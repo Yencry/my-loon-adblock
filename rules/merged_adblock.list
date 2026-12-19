@@ -1,7 +1,7 @@
 #!/bin/bash
 # 聚合广告拦截规则 - Loon格式
-# 生成时间: 2026-12-19 04:11:41
-# 总规则数: 961711
+# 生成时间: 2026-12-19 11:36:10
+# 总规则数: 961818
 # 规则来源: 1Hosts (Lite), hBlock, Multi NORMAL, Fanboy-Cookiemonster, EasylistChina, AdGuardSDNSFilter, rejectAd, Advertising_Domain, Advertising
 
 DOMAIN,! Title: 1Hosts (Lite)
@@ -570944,10 +570944,10 @@ DOMAIN,! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 DOMAIN,! Issues: https://github.com/hagezi/dns-blocklists/issues
 DOMAIN,! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 DOMAIN,! Expires: 8 hours
-IP-CIDR6,! Last modified: 18 Dec 2026 22:36 UTC
-DOMAIN,! Version: 2026.1218.2236.20
+IP-CIDR6,! Last modified: 19 Dec 2026 07:46 UTC
+DOMAIN,! Version: 2026.1219.0746.19
 DOMAIN,! Syntax: AdBlock
-DOMAIN,! Number of entries: 178002
+DOMAIN,! Number of entries: 178072
 DOMAIN,!
 DOMAIN,||telemetry.001-studio.com^
 DOMAIN,||analytics.004gmbh.de^
@@ -570964,7 +570964,6 @@ DOMAIN,||066711p.066711fc9394370f20e8b18dd3ad8ac35bbb9697.com^
 DOMAIN,||stats.071010.xyz^
 DOMAIN,||repo.075a3e36a0a52dcbc568c05788e8a713.biz^
 DOMAIN,||halo.088883.xyz^
-DOMAIN,||7598e46ee4.08bd42404b.com^
 DOMAIN,||0942b5p.0942b5a707ef15f34ab35d715dcb2a66f5598c16.com^
 DOMAIN,||897c4cd046b8467524281c9d5d4cb94d.0dc5127bd3b3bc23fd0c57e8375f595f.de^
 DOMAIN,||ad677108.z.0m00.xyz^
@@ -571536,6 +571535,7 @@ DOMAIN,||tel3adv.112.2o7.net^
 DOMAIN,||telamitelcel.112.2o7.net^
 DOMAIN,||telusquebec.112.2o7.net^
 DOMAIN,||tena.112.2o7.net^
+DOMAIN,||the-n.112.2o7.net^
 DOMAIN,||tirerack.112.2o7.net^
 DOMAIN,||titimbusinessprod.112.2o7.net^
 DOMAIN,||titimparty.112.2o7.net^
@@ -571752,6 +571752,7 @@ DOMAIN,||ewweb.com.102.122.2o7.net^
 DOMAIN,||executiveboard.com.102.122.2o7.net^
 DOMAIN,||fancyfeast.com.102.122.2o7.net^
 DOMAIN,||fathead.com.102.122.2o7.net^
+DOMAIN,||fertilitylifelines.com.102.122.2o7.net^
 DOMAIN,||filmmagic.com.102.122.2o7.net^
 DOMAIN,||financialengines.com.102.122.2o7.net^
 DOMAIN,||findpharma.com.102.122.2o7.net^
@@ -572062,6 +572063,7 @@ DOMAIN,||redhat.102.122.2o7.net^
 DOMAIN,||se.102.122.2o7.net^
 DOMAIN,||uk.102.122.2o7.net^
 DOMAIN,||us.102.122.2o7.net^
+DOMAIN,||provident.hu.122.2o7.net^
 DOMAIN,||112.122.2o7.net^
 DOMAIN,||adultswim.122.2o7.net^
 DOMAIN,||allegis.122.2o7.net^
@@ -572472,6 +572474,7 @@ DOMAIN,||ad1113.7daklolb.info^
 DOMAIN,||ad432.7daklolg.info^
 DOMAIN,||ad206.7dakloliq.info^
 DOMAIN,||7dd252p.7dd2529888775b27191e90c58734713929ff3e97.com^
+DOMAIN,||5b1c358a44.7ee683c197.com^
 DOMAIN,||analytics.7host.net^
 DOMAIN,||sgtm.7k.poker^
 DOMAIN,||sgtm.7kbet.cl^
@@ -573051,7 +573054,6 @@ DOMAIN,||sst.adrock-marketing.de^
 DOMAIN,||serve.ads.gr^
 DOMAIN,||plausible.ads-base.com^
 DOMAIN,||piwik.ads-com.fr^
-DOMAIN,||www.ads8.com^
 DOMAIN,||appvast.adsafeprotected.com^
 DOMAIN,||aufw.adsafeprotected.com^
 DOMAIN,||aufwlb.adsafeprotected.com^
@@ -573251,6 +573253,7 @@ DOMAIN,||home24-ch.affex.org^
 DOMAIN,||home24-com.affex.org^
 DOMAIN,||home24-fr.affex.org^
 DOMAIN,||home24-it.affex.org^
+DOMAIN,||home24-nl.affex.org^
 DOMAIN,||jockey-de.affex.org^
 DOMAIN,||jumia-ci.affex.org^
 DOMAIN,||jumia-co-ke.affex.org^
@@ -574256,6 +574259,7 @@ DOMAIN,||k8s-prdtools-analytic-8d32e5d64d-490410979.us-west-2.elb.amazonaws.com^
 DOMAIN,||matomo-analytics-alb-1789022024.us-west-2.elb.amazonaws.com^
 DOMAIN,||matomo-lb-1084211074.us-west-2.elb.amazonaws.com^
 DOMAIN,||naviga-bi-v2-collector-lb-v2-1653659587.us-west-2.elb.amazonaws.com^
+DOMAIN,||paypal-teechip-takeover-289112641.us-west-2.elb.amazonaws.com^
 DOMAIN,||prd-dvc-pod1-telemetry-alb-podlb-1839613386.us-west-2.elb.amazonaws.com^
 DOMAIN,||product-analytics-prod-ecs-lb-817263848.us-west-2.elb.amazonaws.com^
 DOMAIN,||production-matomo-74119675.us-west-2.elb.amazonaws.com^
@@ -575780,6 +575784,8 @@ DOMAIN,||av8mod-launches.appsflyersdk.com^
 DOMAIN,||avpf8l-cdn-settings.appsflyersdk.com^
 DOMAIN,||awahjk-cdn-settings.appsflyersdk.com^
 DOMAIN,||awahjk-launches.appsflyersdk.com^
+DOMAIN,||awpzpa-gcdsdk.appsflyersdk.com^
+DOMAIN,||awpzpa-launches.appsflyersdk.com^
 DOMAIN,||axrc1y-cdn-settings.appsflyersdk.com^
 DOMAIN,||axrc1y-launches.appsflyersdk.com^
 DOMAIN,||axvh5m-launches.appsflyersdk.com^
@@ -576561,6 +576567,7 @@ DOMAIN,||fdxm0h-launches.appsflyersdk.com^
 DOMAIN,||fdysam-cdn-settings.appsflyersdk.com^
 DOMAIN,||feeok4-cdn-settings.appsflyersdk.com^
 DOMAIN,||feeok4-launches.appsflyersdk.com^
+DOMAIN,||ffbaw1-inapps.appsflyersdk.com^
 DOMAIN,||ffrmtg-cdn-settings.appsflyersdk.com^
 DOMAIN,||fibpc1-cdn-settings.appsflyersdk.com^
 DOMAIN,||fibpc1-conversions.appsflyersdk.com^
@@ -577166,6 +577173,11 @@ DOMAIN,||j2clsf-cdn-settings.appsflyersdk.com^
 DOMAIN,||j4gb9j-cdn-settings.appsflyersdk.com^
 DOMAIN,||j4gb9j-inapps.appsflyersdk.com^
 DOMAIN,||j4gb9j-launches.appsflyersdk.com^
+DOMAIN,||j5izik-adrevenue.appsflyersdk.com^
+DOMAIN,||j5izik-cdn-settings.appsflyersdk.com^
+DOMAIN,||j5izik-conversions.appsflyersdk.com^
+DOMAIN,||j5izik-inapps.appsflyersdk.com^
+DOMAIN,||j5izik-launches.appsflyersdk.com^
 DOMAIN,||j5z3dy-attr.appsflyersdk.com^
 DOMAIN,||j5z3dy-cdn-settings.appsflyersdk.com^
 DOMAIN,||j5z3dy-dynamic-report-api.appsflyersdk.com^
@@ -577438,7 +577450,6 @@ DOMAIN,||kmyaud-skadsdk.appsflyersdk.com^
 DOMAIN,||knhsxg-cdn-settings.appsflyersdk.com^
 DOMAIN,||knhsxg-launches.appsflyersdk.com^
 DOMAIN,||knkmal-cdn-settings.appsflyersdk.com^
-DOMAIN,||knkmal-inapps.appsflyersdk.com^
 DOMAIN,||knkmal-launches.appsflyersdk.com^
 DOMAIN,||knnair-cdn-settings.appsflyersdk.com^
 DOMAIN,||knpjfw-cdn-settings.appsflyersdk.com^
@@ -578392,6 +578403,7 @@ DOMAIN,||r1svdt-inapps.appsflyersdk.com^
 DOMAIN,||r1svdt-launches.appsflyersdk.com^
 DOMAIN,||r2m4s7-cdn-settings.appsflyersdk.com^
 DOMAIN,||r2m4s7-launches.appsflyersdk.com^
+DOMAIN,||r3eiqd-cdn-settings.appsflyersdk.com^
 DOMAIN,||r3eiqd-inapps.appsflyersdk.com^
 DOMAIN,||r3eiqd-launches.appsflyersdk.com^
 DOMAIN,||r88iae-cdn-settings.appsflyersdk.com^
@@ -579508,7 +579520,13 @@ DOMAIN,||zlyd21-launches.appsflyersdk.com^
 DOMAIN,||zmxj9r-cdn-settings.appsflyersdk.com^
 DOMAIN,||zmxj9r-gcdsdk.appsflyersdk.com^
 DOMAIN,||zmxj9r-skadsdkless.appsflyersdk.com^
+DOMAIN,||znkfy9-attr.appsflyersdk.com^
 DOMAIN,||znkfy9-cdn-settings.appsflyersdk.com^
+DOMAIN,||znkfy9-conversions.appsflyersdk.com^
+DOMAIN,||znkfy9-dlsdk.appsflyersdk.com^
+DOMAIN,||znkfy9-dynamic-config-api.appsflyersdk.com^
+DOMAIN,||znkfy9-dynamic-report-api.appsflyersdk.com^
+DOMAIN,||znkfy9-gcdsdk.appsflyersdk.com^
 DOMAIN,||znkfy9-launches.appsflyersdk.com^
 DOMAIN,||znkfy9-skadsdk.appsflyersdk.com^
 DOMAIN,||zo3skh-cdn-settings.appsflyersdk.com^
@@ -580962,12 +580980,12 @@ DOMAIN,||plitch-matomo.westeurope.cloudapp.azure.com^
 DOMAIN,||posthog.westeurope.cloudapp.azure.com^
 DOMAIN,||vm-matomo.westeurope.cloudapp.azure.com^
 DOMAIN,||waas-plausible.westeurope.cloudapp.azure.com^
-DOMAIN,||waws-prod-am2-401-cc5c.westeurope.cloudapp.azure.com^
 DOMAIN,||nifty-tracking-westus-ext.westus.cloudapp.azure.com^
 DOMAIN,||cam-pixel-tracker-prod.azure-api.net^
 DOMAIN,||umami.kindforest-63fb7c16.canadacentral.azurecontainerapps.io^
 DOMAIN,||nomado24-umami.kindhill-73026d8c.northeurope.azurecontainerapps.io^
 DOMAIN,||conqrbi-prod-matomo.mangosmoke-d6fda26f.northeurope.azurecontainerapps.io^
+DOMAIN,||bitspire-umami.happypebble-2e080641.switzerlandnorth.azurecontainerapps.io^
 DOMAIN,||ca-elevatepkgr-umami.orangewater-43d3c975.westeurope.azurecontainerapps.io^
 DOMAIN,||adsdkpreprod.afd.azureedge.net^
 DOMAIN,||bing-ads-display-ads-cdn.afd.azureedge.net^
@@ -581013,7 +581031,6 @@ DOMAIN,||prod-fn-analytics.azurewebsites.net^
 DOMAIN,||unikrew-faceoff-telemetry.azurewebsites.net^
 DOMAIN,||voyadoanalytics.azurewebsites.net^
 DOMAIN,||wapp-gtm-server-tagging.azurewebsites.net^
-DOMAIN,||wats-register.azurewebsites.net^
 DOMAIN,||webanalytics-front-api-beyable-prod.azurewebsites.net^
 DOMAIN,||matomo.azw.at^
 DOMAIN,||oatm.azzaro.com^
@@ -582378,6 +582395,7 @@ DOMAIN,||analytics.bondars.lv^
 DOMAIN,||analytics.bondia.ad^
 DOMAIN,||analytics.bondig.dev^
 DOMAIN,||sst.bondis.nl^
+DOMAIN,||connect.bonicbd.com^
 DOMAIN,||analytics.bonjourben.shop^
 DOMAIN,||sgtm.bonjourben.com^
 DOMAIN,||tracking.bonn.de^
@@ -584238,7 +584256,6 @@ DOMAIN,||sgtm.hometogo.at.cdn.cloudflare.net^
 DOMAIN,||gtm-server.mobiauto.com.br.cdn.cloudflare.net^
 DOMAIN,||ssgtm.cogeco.ca.cdn.cloudflare.net^
 DOMAIN,||umami.ipasign.cc.cdn.cloudflare.net^
-DOMAIN,||stbg.standardbank.com.cd.cdn.cloudflare.net^
 DOMAIN,||sgtm.e-domizil.ch.cdn.cloudflare.net^
 DOMAIN,||sst.homegate.ch.cdn.cloudflare.net^
 DOMAIN,||sgtm.hometogo.ch.cdn.cloudflare.net^
@@ -584342,7 +584359,6 @@ DOMAIN,||sst.greateranglia.co.uk.cdn.cloudflare.net^
 DOMAIN,||sgtm.hometogo.co.uk.cdn.cloudflare.net^
 DOMAIN,||snowplow-collector.simplybusiness.co.uk.cdn.cloudflare.net^
 DOMAIN,||sgtm.parliament.uk.cdn.cloudflare.net^
-DOMAIN,||stbg.liberty.co.za.cdn.cloudflare.net^
 DOMAIN,||changelog-do-metrics-filter-followup.preview.developers.cloudflare.com^
 DOMAIN,||dpena-fm-web-analytics.preview.developers.cloudflare.com^
 DOMAIN,||rebecca-dns-account-analytics.preview.developers.cloudflare.com^
@@ -584982,6 +584998,7 @@ DOMAIN,||sgtm.ef.co.th^
 DOMAIN,||sgtm.ef.co.uk^
 DOMAIN,||metrics.egorestaurants.co.uk^
 DOMAIN,||dx3a-pc-game-metrics.eidos.co.uk^
+DOMAIN,||load.first.electricianslondon247.co.uk^
 DOMAIN,||gtm.electrolux.co.uk^
 DOMAIN,||sgtm.elfcosmetics.co.uk^
 DOMAIN,||sgtm.elitebeautyschool.co.nz^
@@ -586561,6 +586578,7 @@ DOMAIN,||sgtm.logo.com.tr^
 DOMAIN,||analytics.lojaestival.com.br^
 DOMAIN,||gtm.lojalaganexa.com.br^
 DOMAIN,||soureicdn.lojastorra.com.br^
+DOMAIN,||entrada.lojaterapiasdeluz.com.br^
 DOMAIN,||sgtm.lookfantastic.com.hk^
 DOMAIN,||sgtm.lookfantastic.com.sg^
 DOMAIN,||sgtm.lookfantastic.com.tw^
@@ -586763,6 +586781,7 @@ DOMAIN,||gtm.petcircle.com.au^
 DOMAIN,||gtm.phibo.com.br^
 DOMAIN,||tagging.philadelphia.com.mx^
 DOMAIN,||adtrack.phonetrack.com.br^
+DOMAIN,||insights.pickr.com.au^
 DOMAIN,||sst.pierrecardin.com.tr^
 DOMAIN,||analytics.pigz.com.br^
 DOMAIN,||metrics.pizzahut.com.au^
@@ -587367,6 +587386,7 @@ DOMAIN,||gscfreight.com.sg^
 DOMAIN,||gtsteknoloji.com.tr^
 DOMAIN,||guardinhajundiai.com.br^
 DOMAIN,||guarusite.com.br^
+DOMAIN,||guidavid.com.br^
 DOMAIN,||gunsutorna.com.tr^
 DOMAIN,||guterkauf.com.de^
 DOMAIN,||gwtechnologies.com.au^
@@ -588355,6 +588375,7 @@ DOMAIN,||joao.cuccfree.com^
 DOMAIN,||sgtm.cuddleandkind.com^
 DOMAIN,||ss.cudmoda.pl^
 DOMAIN,||sst.cuencasolar.es^
+DOMAIN,||analytics.cuentamo.com^
 DOMAIN,||tracking.cuevana3.eu^
 DOMAIN,||matomo.cuisineactuelle.fr^
 DOMAIN,||matomo.cuisineaz.com^
@@ -589738,6 +589759,7 @@ DOMAIN,||site.domoparis.com^
 DOMAIN,||analytics.domstol.se^
 DOMAIN,||posthog.domvl.net^
 DOMAIN,||matomo.domypaszkowka.pl^
+DOMAIN,||hostingsrv85.dondominio.com^
 DOMAIN,||gtm.donebydeer.com^
 DOMAIN,||estadistiques.donestech.net^
 DOMAIN,||eo.dongdm.cn^
@@ -590078,6 +590100,7 @@ DOMAIN,||sst.dsb.dk^
 DOMAIN,||matomo.dsb365.eu^
 DOMAIN,||matomo.dsc.at^
 DOMAIN,||matomo.dsc1898.de^
+DOMAIN,||plausible.mandic.dscloud.biz^
 DOMAIN,||matomo.dseven.io^
 DOMAIN,||analytics.dsg-schweiz.ch^
 DOMAIN,||matomo.dsg-schweiz.ch^
@@ -590301,7 +590324,6 @@ DOMAIN,||e1fa43p.e1fa43fac4f708d462c8d2870d5fca5e6063eb70.com^
 DOMAIN,||e23ceep.e23cee7c064d179e5b280eb1f208ba510127dc23.com^
 DOMAIN,||svs.e5.be^
 DOMAIN,||alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd^
-DOMAIN,||a2f1fd4b74.e8b319b9fe.com^
 DOMAIN,||e8c6c2p.e8c6c216df424530ff06bab4247a62fc991554fa.com^
 DOMAIN,||plausible.ea-it.de^
 DOMAIN,||matomo.eagleinc.xyz^
@@ -590314,6 +590336,7 @@ DOMAIN,||stats.eanadev.org^
 DOMAIN,||sgtm.earlybird.dk^
 DOMAIN,||adserver.earlygame.com^
 DOMAIN,||sgtm.earlygame.com^
+DOMAIN,||matomo.earnmoretools.com^
 DOMAIN,||ads.earnnovel.com^
 DOMAIN,||sgtm.earthechofoods.com^
 DOMAIN,||plausible.earthmc.net^
@@ -590368,7 +590391,6 @@ DOMAIN,||sgtm.easypara.com^
 DOMAIN,||sgtm.easypara.es^
 DOMAIN,||sgtm.easypara.fr^
 DOMAIN,||sgtm.easypara.it^
-DOMAIN,||sw7xnfm8.edge.easyredir.net^
 DOMAIN,||matomo.easysites.uk^
 DOMAIN,||sgtm.easytoys.at^
 DOMAIN,||sgtm.easytoys.be^
@@ -591072,7 +591094,6 @@ DOMAIN,||sgtm.en-ambi.com^
 DOMAIN,||sgtm.employment.en-japan.com^
 DOMAIN,||sgtm.haken.en-japan.com^
 DOMAIN,||matomo.en-software.de^
-DOMAIN,||www.en46lr1p73iw6l9g6fr.rest^
 DOMAIN,||stats.enableme.org^
 DOMAIN,||stats.enacast.com^
 DOMAIN,||ads.enalquiler.com^
@@ -591818,7 +591839,6 @@ DOMAIN,||grafana.f247.com^
 DOMAIN,||analytics.f2b211.com^
 DOMAIN,||plausible.f2f.fr^
 DOMAIN,||plausible.f2f.net^
-DOMAIN,||ffef5f87c6.f39ed77283.com^
 DOMAIN,||matomo.f3n.de^
 DOMAIN,||matomo.f3v.de^
 DOMAIN,||gtm.f45training.com^
@@ -592285,7 +592305,6 @@ DOMAIN,||matomo.cl06.firemultimedia.eu^
 DOMAIN,||stats.firmenabc.com^
 DOMAIN,||matomo.firmenauto.de^
 DOMAIN,||analytics.firstaidbeauty.com^
-DOMAIN,||analytics.firstcitizens.com^
 DOMAIN,||track.firstdata.io^
 DOMAIN,||analytics.firsthive.com^
 DOMAIN,||sgtm.firstimpression.com^
@@ -592487,6 +592506,7 @@ DOMAIN,||stats.fluxai.art^
 DOMAIN,||analytics.fluxly.net^
 DOMAIN,||matomo.flw.li^
 DOMAIN,||53rgnnx.wemap-analytics.fly.dev^
+DOMAIN,||barcodehq-umami.fly.dev^
 DOMAIN,||deliveryvip-plausible.fly.dev^
 DOMAIN,||devsnorte-plausible.fly.dev^
 DOMAIN,||flyio-posthog.fly.dev^
@@ -592732,6 +592752,7 @@ DOMAIN,||piwik.freakoutgames.com^
 DOMAIN,||gtm.freddywear.de^
 DOMAIN,||metrics.frederiqueconstant.com^
 DOMAIN,||metrics.fredperry.com^
+DOMAIN,||d.fredrin.com^
 DOMAIN,||pascal-coursac.pages-perso.free.fr^
 DOMAIN,||otel-collector.mgmt.free-now.com^
 DOMAIN,||analytics.free-work.com^
@@ -594033,7 +594054,6 @@ DOMAIN,||grokhard.goatcounter.com^
 DOMAIN,||guillegos-sites.goatcounter.com^
 DOMAIN,||gumarapus.goatcounter.com^
 DOMAIN,||gwyers.goatcounter.com^
-DOMAIN,||hadejkde.goatcounter.com^
 DOMAIN,||hanji.goatcounter.com^
 DOMAIN,||haseebmajid.goatcounter.com^
 DOMAIN,||heimstaette.goatcounter.com^
@@ -594088,6 +594108,7 @@ DOMAIN,||lebendigekrippepaderborn.goatcounter.com^
 DOMAIN,||lena-binkowski.goatcounter.com^
 DOMAIN,||linerly.goatcounter.com^
 DOMAIN,||localhosed.goatcounter.com^
+DOMAIN,||lofonnetwork.goatcounter.com^
 DOMAIN,||lookitsmetimotheus.goatcounter.com^
 DOMAIN,||low-quality-transcripts.goatcounter.com^
 DOMAIN,||lspeed.goatcounter.com^
@@ -594211,6 +594232,7 @@ DOMAIN,||tristanblog.goatcounter.com^
 DOMAIN,||trool.goatcounter.com^
 DOMAIN,||tungjung.goatcounter.com^
 DOMAIN,||twoistoomany.goatcounter.com^
+DOMAIN,||twop0intfive.goatcounter.com^
 DOMAIN,||ubr.goatcounter.com^
 DOMAIN,||ultimategopher.goatcounter.com^
 DOMAIN,||umcconnell.goatcounter.com^
@@ -595180,6 +595202,7 @@ DOMAIN,||tags.azadliq.org.greylabeldelivery.com^
 DOMAIN,||tags.azatliq.org.greylabeldelivery.com^
 DOMAIN,||tags.azattyk.org.greylabeldelivery.com^
 DOMAIN,||tags.azattyq.org.greylabeldelivery.com^
+DOMAIN,||tags.azattyqasia.org.greylabeldelivery.com^
 DOMAIN,||tags.benarnews.org.greylabeldelivery.com^
 DOMAIN,||tags.europalibera.org.greylabeldelivery.com^
 DOMAIN,||tags.evropaelire.org.greylabeldelivery.com^
@@ -595204,6 +595227,7 @@ DOMAIN,||tags.tavneos.com.pc-hmt.greylabeldelivery.com^
 DOMAIN,||tags.tavneospro.com.pc-hmt.greylabeldelivery.com^
 DOMAIN,||tags.tedimpact.com.pc-hmt.greylabeldelivery.com^
 DOMAIN,||tags.tepezza.com.pc-hmt.greylabeldelivery.com^
+DOMAIN,||tags.3m.com.pk.greylabeldelivery.com^
 DOMAIN,||collect.calvinklein.pl.greylabeldelivery.com^
 DOMAIN,||tags.calvinklein.pl.greylabeldelivery.com^
 DOMAIN,||omt.dm.pl.greylabeldelivery.com^
@@ -596965,7 +596989,6 @@ DOMAIN,||stats.host-on.de^
 DOMAIN,||ext.host-tracker.com^
 DOMAIN,||generate18e304.host07q.cfd^
 DOMAIN,||newfile2050.host07q.cfd^
-DOMAIN,||www.host11s.cfd^
 DOMAIN,||www.host13v.cfd^
 DOMAIN,||matomo.host4.biz^
 DOMAIN,||analytics.host4me.top^
@@ -598356,7 +598379,6 @@ DOMAIN,||matomo.islesurlasorguetourisme.com^
 DOMAIN,||sgtm.ism-cologne.com^
 DOMAIN,||sgtm.ism-cologne.de^
 DOMAIN,||stats.ismyswitchpatched.com^
-DOMAIN,||monitor.isnssdk.com^
 DOMAIN,||matomo.iso-gruppe.com^
 DOMAIN,||matomo.isof.se^
 DOMAIN,||adserver.isokolka.eu^
@@ -601159,7 +601181,6 @@ DOMAIN,||9a9tvn6snqnhpn07b9o796an3.litix.io^
 DOMAIN,||9gtqpdcihb6s36gpe1n9fpuag.litix.io^
 DOMAIN,||9p6ak6o2ppuvr67gglfm5dttu.litix.io^
 DOMAIN,||a9liutkpo5ip4ahd7vcf61qmg.litix.io^
-DOMAIN,||an2k8brpvpadqvbrkfm5sm0d9.litix.io^
 DOMAIN,||ap0m7ekq1k4486mo4vh9fsktk.litix.io^
 DOMAIN,||bbh9mqlh0bi8si8rd8kc86qf7.litix.io^
 DOMAIN,||bo0tihe29g9lqgp5qflu7i9n9.litix.io^
@@ -601190,7 +601211,6 @@ DOMAIN,||ia1rl46asqp0tjjv633e83ueu.litix.io^
 DOMAIN,||img.litix.io^
 DOMAIN,||inferred.litix.io^
 DOMAIN,||ir8g4jv6crgir51psbohtljnq.litix.io^
-DOMAIN,||jhkofogd7o2vmq7tsethc4c6t.litix.io^
 DOMAIN,||jogerbo5nk3a89o4gs23pv6n7.litix.io^
 DOMAIN,||johjeanlv1k6mvj73mqjntbhj.litix.io^
 DOMAIN,||kb7s7a4f1erpavp8o5rh14j14.litix.io^
@@ -601242,6 +601262,7 @@ DOMAIN,||invest.livaxxen.org^
 DOMAIN,||market.livaxxen.org^
 DOMAIN,||analytics.livck.cloud^
 DOMAIN,||analytics.live.com^
+DOMAIN,||www.live-icloud.com^
 DOMAIN,||metrics.live2.ai^
 DOMAIN,||analytics.livearenasports.com^
 DOMAIN,||sgtm.livebetter.eu^
@@ -601281,6 +601302,7 @@ DOMAIN,||ads.livetv906.me^
 DOMAIN,||ads.livetv907.me^
 DOMAIN,||ads.livetv934.me^
 DOMAIN,||ads.livetv937.me^
+DOMAIN,||ads.livetv943.me^
 DOMAIN,||statistik.livingdata.de^
 DOMAIN,||metrics.livinghaus.de^
 DOMAIN,||sst.livinity.com^
@@ -604249,6 +604271,7 @@ DOMAIN,||ad25.dl.mz.de^
 DOMAIN,||ad28.dl.mz.de^
 DOMAIN,||ad6.dl.mz.de^
 DOMAIN,||drive-v2.mz.de^
+DOMAIN,||polencapital-aml.mzgw.cc^
 DOMAIN,||applytics.mzhlhrfr8z.info^
 DOMAIN,||matomo.mztx.de^
 DOMAIN,||metrics.mzwallace.com^
@@ -605810,12 +605833,16 @@ DOMAIN,||te-ackermann-ch.oghub.io^
 DOMAIN,||te-baur-de.oghub.io^
 DOMAIN,||te-creation-l-de.oghub.io^
 DOMAIN,||te-forwarder-ext.oghub.io^
+DOMAIN,||te-frankonia-at.oghub.io^
 DOMAIN,||te-frankonia-com.oghub.io^
 DOMAIN,||te-frankonia-de.oghub.io^
 DOMAIN,||te-frankoniamoda-ch.oghub.io^
 DOMAIN,||te-heine-at.oghub.io^
+DOMAIN,||te-heine-ch.oghub.io^
 DOMAIN,||te-heine-de.oghub.io^
 DOMAIN,||te-heine-shop-nl.oghub.io^
+DOMAIN,||te-helline-fr.oghub.io^
+DOMAIN,||te-imwalking-de.oghub.io^
 DOMAIN,||te-jelmoli-shop-ch.oghub.io^
 DOMAIN,||te-lascana-ch.oghub.io^
 DOMAIN,||te-limango-de.oghub.io^
@@ -605830,6 +605857,7 @@ DOMAIN,||te-witt-international-cz.oghub.io^
 DOMAIN,||te-witt-international-sk.oghub.io^
 DOMAIN,||te-witt-weiden-ch.oghub.io^
 DOMAIN,||te-witt-weiden-de.oghub.io^
+DOMAIN,||te-your-look-for-less-nl.oghub.io^
 DOMAIN,||te-your-look-for-less-se.oghub.io^
 DOMAIN,||tp-ackermann-ch.oghub.io^
 DOMAIN,||tp-ambria-de.oghub.io^
@@ -606143,6 +606171,9 @@ DOMAIN,||analytics.onrecruit.net^
 DOMAIN,||analytics.onrelayer.co^
 DOMAIN,||analytics-q10v.onrender.com^
 DOMAIN,||dez-umami-analytics.onrender.com^
+DOMAIN,||filein-plausible.onrender.com^
+DOMAIN,||marsell-umami.onrender.com^
+DOMAIN,||plausible-ou4h.onrender.com^
 DOMAIN,||snap-pixel.onrender.com^
 DOMAIN,||telemetry-track-prod.onrender.com^
 DOMAIN,||umami-37qe.onrender.com^
@@ -606730,6 +606761,7 @@ DOMAIN,||infowarship.pages.dev^
 DOMAIN,||nukipa-brokr.pages.dev^
 DOMAIN,||perfops-rum-analytics.pages.dev^
 DOMAIN,||plausible-ly-005.pages.dev^
+DOMAIN,||posthog-proxy.pages.dev^
 DOMAIN,||rarescanner-telemetry.pages.dev^
 DOMAIN,||t9p8kyhrgf05rsmcax.pages.dev^
 DOMAIN,||traffic-hero.pages.dev^
@@ -606986,6 +607018,7 @@ DOMAIN,||metrics.paybysepa.net^
 DOMAIN,||serve.paycentive.net^
 DOMAIN,||otel.paychex.com^
 DOMAIN,||umami.paychex.eu^
+DOMAIN,||lq.payeessarif.com^
 DOMAIN,||checkout-analytics-backend.payever.org^
 DOMAIN,||metrics.payfit.com^
 DOMAIN,||metrics.paykings.com^
@@ -608214,6 +608247,7 @@ DOMAIN,||m866.prsanomat.fi^
 DOMAIN,||sp-analytics.prtl.co^
 DOMAIN,||paves.prudishfakerswaag.cyou^
 DOMAIN,||matomo.pruefungshefte.de^
+DOMAIN,||tc.prusa3d.com^
 DOMAIN,||matomo.przedsiebiorcydlaregionu.pl^
 DOMAIN,||analytics.ps-kaelteklima.de^
 DOMAIN,||analytics.ps5mods.ru^
@@ -609121,7 +609155,6 @@ DOMAIN,||metrics.rejeanne-underwear.com^
 DOMAIN,||analytics.rejobs.org^
 DOMAIN,||sst.rejsesiden.dk^
 DOMAIN,||ads.rekini.lv^
-DOMAIN,||ad.reklam.xyz^
 DOMAIN,||r.reklam5.com^
 DOMAIN,||metrics.rekt.fr^
 DOMAIN,||matomo.rekuest.app^
@@ -613320,6 +613353,7 @@ DOMAIN,||cmn-matomo.steamulo.org^
 DOMAIN,||matomo.steb-koeln.de^
 DOMAIN,||data.stedentrips.nl^
 DOMAIN,||analytics.steempro.com^
+DOMAIN,||umami.stefanbauer.com^
 DOMAIN,||metrics.stefanel.com^
 DOMAIN,||matomo.steffenblickle.de^
 DOMAIN,||matomo.steiermark.com^
@@ -614428,6 +614462,7 @@ DOMAIN,||ads.teacherfucksteens.com^
 DOMAIN,||nbnbnb.teachery.co^
 DOMAIN,||analytics.teachfloor.co^
 DOMAIN,||gtm.teachingchannel.com^
+DOMAIN,||web-prod.teachscribe.com^
 DOMAIN,||umami.s1.teadoboz.dev^
 DOMAIN,||sgtm.teag.de^
 DOMAIN,||sgtm.teag-mobil.de^
@@ -615355,6 +615390,7 @@ DOMAIN,||matomo-abt.tiw.agency^
 DOMAIN,||sgtm.tiwos.nl^
 DOMAIN,||otel.monitoring.tixforgigs.dev^
 DOMAIN,||pxl-eu.tixityrabovuro.com^
+DOMAIN,||pxl-us.tixityrabovuro.com^
 DOMAIN,||matomo.ugc.preprod.tizy-studio.fr^
 DOMAIN,||google.tj.cn^
 DOMAIN,||sgtm.tjapan.jp^
@@ -618423,6 +618459,8 @@ DOMAIN,||statistik.weiterbildung-hessen.de^
 DOMAIN,||tracking.weiterbildung-mv.de^
 DOMAIN,||cdn.weiye.net^
 DOMAIN,||analytics.weizenbaum-institut.de^
+DOMAIN,||umami.wekele.com^
+DOMAIN,||umami01.wekele.com^
 DOMAIN,||analytic.wekiss.com^
 DOMAIN,||analytics.welcmpass.info^
 DOMAIN,||otel.welcometothejungle.com^
@@ -621055,6 +621093,7 @@ DOMAIN,||553bce7071.com^
 DOMAIN,||554koaylwga7.top^
 DOMAIN,||555d1.com^
 DOMAIN,||555dy8s.com^
+DOMAIN,||5566333.cn^
 DOMAIN,||557lhrqr422uvcx9.cyou^
 DOMAIN,||5598w5.com^
 DOMAIN,||5599912.com^
@@ -621438,6 +621477,7 @@ DOMAIN,||99downloads.de^
 DOMAIN,||99riav13.com^
 DOMAIN,||99tianxin.com^
 DOMAIN,||9a8f641701.com^
+DOMAIN,||9ckex7lxg.com^
 DOMAIN,||9d992bc3669c19219bd556efc6b9569b2d09ff60.com^
 DOMAIN,||9dotsmedia.com^
 DOMAIN,||9fwz.com^
@@ -621519,6 +621559,7 @@ DOMAIN,||aainflightentertainment.com^
 DOMAIN,||aainfligjt.com^
 DOMAIN,||aainri.org^
 DOMAIN,||aalearninghub.com^
+DOMAIN,||aamtsayh.com^
 DOMAIN,||aanncestry.com^
 DOMAIN,||aaoffice.cn^
 DOMAIN,||aaomf.org^
@@ -621543,6 +621584,7 @@ DOMAIN,||abatakindergarten.com^
 DOMAIN,||abazelfan.com^
 DOMAIN,||abb030d6a7.com^
 DOMAIN,||abbandemo.com^
+DOMAIN,||abbeyintervalfetched.com^
 DOMAIN,||abbq.cn^
 DOMAIN,||abbyychina.com^
 DOMAIN,||abc-apotheke-hamburg.de^
@@ -622045,6 +622087,7 @@ DOMAIN,||adsmarket.com^
 DOMAIN,||adsmediacl.com^
 DOMAIN,||adsmediaextensions.com^
 DOMAIN,||adsmedium001.pl^
+DOMAIN,||adsmetricx.xyz^
 DOMAIN,||adsnet.se^
 DOMAIN,||adsonar.co^
 DOMAIN,||adsonlinesite.com^
@@ -622651,6 +622694,8 @@ DOMAIN,||allayravage.com^
 DOMAIN,||allbaushop.com^
 DOMAIN,||allbeactive.com^
 DOMAIN,||allbirdswien.at^
+DOMAIN,||allblock.app^
+DOMAIN,||allblock.net^
 DOMAIN,||allbuysport.com^
 DOMAIN,||allcitiesoverheadoor.com^
 DOMAIN,||allcoins.pw^
@@ -623313,6 +623358,7 @@ DOMAIN,||appverification.net^
 DOMAIN,||appzdownloadz.top^
 DOMAIN,||apqdqnli.shop^
 DOMAIN,||apremiumsurf.com^
+DOMAIN,||apresemboss.click^
 DOMAIN,||apricoit.com^
 DOMAIN,||aprileonline.com^
 DOMAIN,||aprilmusic.com^
@@ -623603,7 +623649,6 @@ DOMAIN,||aspirationlocksmithsupplant.com^
 DOMAIN,||aspirininvitedexhaust.com^
 DOMAIN,||aspwg.cn^
 DOMAIN,||asqbatqk.com^
-DOMAIN,||asregisteelchan.com^
 DOMAIN,||ass.net^
 DOMAIN,||assailflatten.com^
 DOMAIN,||assakqxpomho.in^
@@ -623618,7 +623663,6 @@ DOMAIN,||assoc-amazon.cn^
 DOMAIN,||associatedaft.com^
 DOMAIN,||associatedsearches.com^
 DOMAIN,||assortmenthungryantique.com^
-DOMAIN,||assortplaintiffwailing.com^
 DOMAIN,||assurances-aac.fr^
 DOMAIN,||assuredwhoa.com^
 DOMAIN,||assusrouter.com^
@@ -623830,7 +623874,6 @@ DOMAIN,||auto-export-augsburg.de^
 DOMAIN,||auto-fidan.com^
 DOMAIN,||auto-reifen-potsdam.de^
 DOMAIN,||autoabdeckungsfabrik.com^
-DOMAIN,||autoaccountly.com^
 DOMAIN,||autoankauf-y.de^
 DOMAIN,||autobkk.com^
 DOMAIN,||autobodiparts.com^
@@ -624070,7 +624113,9 @@ DOMAIN,||bachmantrains.com^
 DOMAIN,||bacigalupo-autoteile.de^
 DOMAIN,||back-dani.shop^
 DOMAIN,||backdeckbbq.vip^
+DOMAIN,||backen-shop.com^
 DOMAIN,||backenundsuben.com^
+DOMAIN,||backersmungoos.com^
 DOMAIN,||backgroundrunway.com^
 DOMAIN,||backhoemoya.cfd^
 DOMAIN,||backmerriment.com^
@@ -624127,6 +624172,7 @@ DOMAIN,||bajhsdu.com^
 DOMAIN,||bajielm.com^
 DOMAIN,||bajqfodah.com^
 DOMAIN,||bakaoaikeujr.com^
+DOMAIN,||bake-store.com^
 DOMAIN,||bakedoverspendtiming.com^
 DOMAIN,||bakerrabatt.de^
 DOMAIN,||bakesmod.com^
@@ -624274,6 +624320,7 @@ DOMAIN,||batemancarucal.com^
 DOMAIN,||bathelalkhair.sa^
 DOMAIN,||bathelalkhair-est.sa^
 DOMAIN,||bathelalkhairest.sa^
+DOMAIN,||batismodejava.dev^
 DOMAIN,||batsedgx.vip^
 DOMAIN,||battaerd.com^
 DOMAIN,||battlefeild.org^
@@ -624476,6 +624523,7 @@ DOMAIN,||beipartners.com^
 DOMAIN,||bejf8trk.com^
 DOMAIN,||beker-technik24.com^
 DOMAIN,||bekindeveryone.com^
+DOMAIN,||bekkowakenspantoon.cyou^
 DOMAIN,||beklefkiom.com^
 DOMAIN,||bekleidunggadgets.com^
 DOMAIN,||bekleidungsoutlet.com^
@@ -624893,6 +624941,7 @@ DOMAIN,||bgp96.sbs^
 DOMAIN,||bgp97.sbs^
 DOMAIN,||bgp98.sbs^
 DOMAIN,||bgp99.sbs^
+DOMAIN,||bgtwknxqlpp.com^
 DOMAIN,||bh.ke^
 DOMAIN,||bh-shop-online.com^
 DOMAIN,||bhajandarshan.com^
@@ -625064,6 +625113,7 @@ DOMAIN,||bioapoteka.store^
 DOMAIN,||bioclinord.info^
 DOMAIN,||bioen-tech.de^
 DOMAIN,||bioenergielogistik.de^
+DOMAIN,||bioherby.de^
 DOMAIN,||bioholzpellets.de^
 DOMAIN,||biologischeshop.com^
 DOMAIN,||biologischestation.de^
@@ -625322,6 +625372,7 @@ DOMAIN,||bmstox.com^
 DOMAIN,||bmverify.com^
 DOMAIN,||bmwadvent.com^
 DOMAIN,||bmwmt2026online.com^
+DOMAIN,||bmyvaqzisqu.de^
 DOMAIN,||bn10strk.com^
 DOMAIN,||bnc6d.xyz^
 DOMAIN,||bndozm.com^
@@ -626035,6 +626086,7 @@ DOMAIN,||cache-cdn.org^
 DOMAIN,||cache-mcp.com^
 DOMAIN,||cacheannouncingregister.com^
 DOMAIN,||cacholatowinghi.com^
+DOMAIN,||cachoumuckily.rest^
 DOMAIN,||caclickst.com^
 DOMAIN,||caclulator.net^
 DOMAIN,||cacollypetfood.com^
@@ -626362,6 +626414,7 @@ DOMAIN,||casono.se^
 DOMAIN,||casperspins777.com^
 DOMAIN,||caspharmacy.com^
 DOMAIN,||cassandrawealthadvisors.com^
+DOMAIN,||cassglutter.com^
 DOMAIN,||castanerschuhesale.de^
 DOMAIN,||castee.com^
 DOMAIN,||castefiy.com^
@@ -626468,6 +626521,7 @@ DOMAIN,||cdluck.com^
 DOMAIN,||cdm-analytics.com^
 DOMAIN,||cdn-3am-sg-03.com^
 DOMAIN,||cdn-aws.net^
+DOMAIN,||cdn-cs.com^
 DOMAIN,||cdn-feishu.com^
 DOMAIN,||cdn-global-mst.com^
 DOMAIN,||cdn-gw-dv.io^
@@ -626530,6 +626584,7 @@ DOMAIN,||cellphones.homes^
 DOMAIN,||cellularbeton.it^
 DOMAIN,||celorin.com^
 DOMAIN,||celsiustypically.com^
+DOMAIN,||celtismbenny.rest^
 DOMAIN,||cemeterybonnet.com^
 DOMAIN,||cemx.app^
 DOMAIN,||cenatrix.com^
@@ -626634,6 +626689,7 @@ DOMAIN,||championclchile.com^
 DOMAIN,||championdanmark.com^
 DOMAIN,||championsuomi.com^
 DOMAIN,||championwp.com^
+DOMAIN,||chamtuboalteecu.net^
 DOMAIN,||chance-ad.com^
 DOMAIN,||chancygenerallyfibber.com^
 DOMAIN,||chandlermore.com^
@@ -626802,6 +626858,7 @@ DOMAIN,||cho-chin.com^
 DOMAIN,||choacmax.xyz^
 DOMAIN,||choathaugla.net^
 DOMAIN,||chocolatehigherpicked.com^
+DOMAIN,||chodri.com^
 DOMAIN,||choicehodels.com^
 DOMAIN,||choicenowornot.com^
 DOMAIN,||chokupsupto.com^
@@ -627080,6 +627137,7 @@ DOMAIN,||clldirectasianew.club^
 DOMAIN,||clloudia.com^
 DOMAIN,||cllumbia.com^
 DOMAIN,||clmcom.com^
+DOMAIN,||clmwwmzceoswb.website^
 DOMAIN,||clnor.com^
 DOMAIN,||cloakroomaileeninquiry.com^
 DOMAIN,||cloakroomreveal.com^
@@ -628032,6 +628090,7 @@ DOMAIN,||cyclingmavic.com^
 DOMAIN,||cycloneforest.info^
 DOMAIN,||cyclonesand.com^
 DOMAIN,||cyhbrjf.cn^
+DOMAIN,||cykifekaponufu.com^
 DOMAIN,||cyklusobchod.com^
 DOMAIN,||cymaisesudsy.cyou^
 DOMAIN,||cymatiumandcavetto.com^
@@ -628146,6 +628205,7 @@ DOMAIN,||dailypromotion.biz^
 DOMAIN,||dailystarnewstoday.com^
 DOMAIN,||dailytelegraphnewstoday.com^
 DOMAIN,||dailyworkouts.de^
+DOMAIN,||daimielkibitka.click^
 DOMAIN,||daisybabysitting.com^
 DOMAIN,||daisyonline.net^
 DOMAIN,||daithangloi.com^
@@ -628182,6 +628242,7 @@ DOMAIN,||dancingpdf.com^
 DOMAIN,||dancingrabbitquailpreserve.net^
 DOMAIN,||danddnailandspa.com^
 DOMAIN,||dando.xyz^
+DOMAIN,||dangerfiddlesticks.com^
 DOMAIN,||dangongshijie.com^
 DOMAIN,||dangotech.de^
 DOMAIN,||danielchristianmenswear.com^
@@ -628371,6 +628432,7 @@ DOMAIN,||dcpnilanga.in^
 DOMAIN,||dctiswz.com^
 DOMAIN,||dczq.org^
 DOMAIN,||dd1g.com^
+DOMAIN,||dd9l7e6ghme8pbk.xyz^
 DOMAIN,||ddailymail.com^
 DOMAIN,||dddyizhan.com^
 DOMAIN,||ddgjwrj.cc^
@@ -628666,6 +628728,7 @@ DOMAIN,||deprecateouterrust.com^
 DOMAIN,||depressingadapted.com^
 DOMAIN,||depressingchanginggraduated.com^
 DOMAIN,||depressively.com^
+DOMAIN,||depucelaisled.rest^
 DOMAIN,||der-einblick.de^
 DOMAIN,||der-reiseexperte.de^
 DOMAIN,||der-schnapsstodlsale.com^
@@ -629007,6 +629070,7 @@ DOMAIN,||disleyplus.com^
 DOMAIN,||disloyalmeddling.com^
 DOMAIN,||dismayingbemoanassume.com^
 DOMAIN,||dismissedsmoothlydo.com^
+DOMAIN,||dismitflux.com^
 DOMAIN,||disnegplus.com^
 DOMAIN,||disnelplus.com^
 DOMAIN,||disnenyplus.com^
@@ -629297,7 +629361,6 @@ DOMAIN,||downloaddash.com^
 DOMAIN,||downloadfreecracks.com^
 DOMAIN,||downloadkiwi.com^
 DOMAIN,||downloadmanagernow.com^
-DOMAIN,||downloadr.xyz^
 DOMAIN,||downloadsecretchimney.com^
 DOMAIN,||downloadwindirstat.com^
 DOMAIN,||downloadwizard.com^
@@ -629457,7 +629520,6 @@ DOMAIN,||dronelupa.fi^
 DOMAIN,||dronerc.it^
 DOMAIN,||dronred.com^
 DOMAIN,||droogies.org^
-DOMAIN,||dropaxfario.cfd^
 DOMAIN,||drosselberg-apotheke.de^
 DOMAIN,||droveselection.com^
 DOMAIN,||drownprosecutordenial.com^
@@ -629829,6 +629891,7 @@ DOMAIN,||ecoreichholz.com^
 DOMAIN,||ecotrackings.com^
 DOMAIN,||ecotransgas.com^
 DOMAIN,||ecpicsuz.com^
+DOMAIN,||ecpjknx5ukywjt89y4zhv.cfd^
 DOMAIN,||ecqph.com^
 DOMAIN,||ecs-solutions.net^
 DOMAIN,||ecstasy-baby.net^
@@ -630002,6 +630065,7 @@ DOMAIN,||ejky.top^
 DOMAIN,||ejppayment.com^
 DOMAIN,||ekacvda.com^
 DOMAIN,||ekahigrillandcatering.com^
+DOMAIN,||ekdky.cn^
 DOMAIN,||ekdlwhph.shop^
 DOMAIN,||ekingalpha.com^
 DOMAIN,||eko-styk.pl^
@@ -631065,6 +631129,7 @@ DOMAIN,||fauke.de^
 DOMAIN,||faultssuit.com^
 DOMAIN,||faunugraipt.com^
 DOMAIN,||fauracia.biz^
+DOMAIN,||fauvismfowler.com^
 DOMAIN,||favbet999.com^
 DOMAIN,||favfot.com^
 DOMAIN,||favicri.pt^
@@ -631522,7 +631587,6 @@ DOMAIN,||fkn8s74mztrk.com^
 DOMAIN,||fknmxv7zenzxhy4kpgqj.cyou^
 DOMAIN,||fkyhheogpci.com^
 DOMAIN,||fkyzrusubrf.com^
-DOMAIN,||flabbyyolkinfection.com^
 DOMAIN,||flagmantensity.com^
 DOMAIN,||flagshipism.com^
 DOMAIN,||flair-hamburg.de^
@@ -631678,6 +631742,7 @@ DOMAIN,||fmuduhotko.com^
 DOMAIN,||fmyh.net^
 DOMAIN,||fn3qzvrbvemon9bl4.cyou^
 DOMAIN,||fnbo.org^
+DOMAIN,||fnhsrjzaemzhi.online^
 DOMAIN,||fnljh66p79jc8gi6hric6.cyou^
 DOMAIN,||fnlockr.com^
 DOMAIN,||fnlovesk.best^
@@ -632000,6 +632065,7 @@ DOMAIN,||friendssaidnecessity.com^
 DOMAIN,||frightenoncoming.com^
 DOMAIN,||friluftsbillig.com^
 DOMAIN,||friluftsshopde.com^
+DOMAIN,||friluftsverkauf.com^
 DOMAIN,||friluftswear.com^
 DOMAIN,||frioaislantes.com^
 DOMAIN,||frisch-versand.de^
@@ -632306,6 +632372,7 @@ DOMAIN,||gamob.com^
 DOMAIN,||ganatics.com^
 DOMAIN,||gandjaircraft.com^
 DOMAIN,||gangsterbrightest.com^
+DOMAIN,||gangsterrock.com^
 DOMAIN,||gannioutlet.de^
 DOMAIN,||gaomingbo.com^
 DOMAIN,||gaoshouyou.com^
@@ -632324,7 +632391,6 @@ DOMAIN,||gardeningenthusiast.com^
 DOMAIN,||gardenmow.com^
 DOMAIN,||gardenpoint.info^
 DOMAIN,||gardeprowildkamera.de^
-DOMAIN,||gargiulocpa.com^
 DOMAIN,||garibomail2893.biz^
 DOMAIN,||garimela.com^
 DOMAIN,||garpbs.com^
@@ -632341,6 +632407,7 @@ DOMAIN,||garten-sommer.de^
 DOMAIN,||garten-unser.de^
 DOMAIN,||garten-werkzeugshop.com^
 DOMAIN,||garten66.ch^
+DOMAIN,||gartenaccessoiresshop.com^
 DOMAIN,||gartenbarriere.com^
 DOMAIN,||gartenbau-service.de^
 DOMAIN,||gartenbaurheinruhr.de^
@@ -632952,6 +633019,7 @@ DOMAIN,||glow-garten.com^
 DOMAIN,||glowency.de^
 DOMAIN,||glowmindstore.com^
 DOMAIN,||glowtra.de^
+DOMAIN,||glozesyuanlamda.cyou^
 DOMAIN,||glp1-apotheke.com^
 DOMAIN,||glp1apotheke.com^
 DOMAIN,||glpura.com^
@@ -633344,6 +633412,7 @@ DOMAIN,||grillwelten.com^
 DOMAIN,||grillwizz-grillreiniger.de^
 DOMAIN,||grillzentrum.com^
 DOMAIN,||grinmeup.shop^
+DOMAIN,||grippechakobualii.cyou^
 DOMAIN,||griw.xyz^
 DOMAIN,||grocoowk.com^
 DOMAIN,||grogood.com^
@@ -633623,6 +633692,7 @@ DOMAIN,||hamaraswaraj.in^
 DOMAIN,||hamburg-modehaus.de^
 DOMAIN,||hamburger-versand.de^
 DOMAIN,||hamburgermenetekel.de^
+DOMAIN,||hameemislam.com^
 DOMAIN,||hamgaming.com^
 DOMAIN,||hammockaviation.com^
 DOMAIN,||hammocksilverincredibly.com^
@@ -634049,6 +634119,7 @@ DOMAIN,||hentai4u.net^
 DOMAIN,||hentoshphotography.com^
 DOMAIN,||heowaihtj.top^
 DOMAIN,||hepsibiryerde.com^
+DOMAIN,||hera-personalleasing.de^
 DOMAIN,||herat.site^
 DOMAIN,||herbalraising.com^
 DOMAIN,||herbertacheer.qpon^
@@ -634085,6 +634156,7 @@ DOMAIN,||hetapus.com^
 DOMAIN,||hetartwg.com^
 DOMAIN,||hetaruwg.com^
 DOMAIN,||hetspui.nl^
+DOMAIN,||heuchszelkovareships.cfd^
 DOMAIN,||heudorfer-fahrradladen.de^
 DOMAIN,||hevia.finance^
 DOMAIN,||hewawkward.com^
@@ -634546,6 +634618,7 @@ DOMAIN,||hsyfcenter.com^
 DOMAIN,||ht10h.vip^
 DOMAIN,||hte-handel.de^
 DOMAIN,||hthgamingpro.com^
+DOMAIN,||htintbxouyagj.space^
 DOMAIN,||htjrlm.com^
 DOMAIN,||htjz.com^
 DOMAIN,||htk8goh8k.cyou^
@@ -634628,6 +634701,7 @@ DOMAIN,||huobi.ong^
 DOMAIN,||huoronggl.com^
 DOMAIN,||hupsteel.com^
 DOMAIN,||huqigame.com^
+DOMAIN,||hurdlebustleroutine.com^
 DOMAIN,||hurr-durr.cc^
 DOMAIN,||hurtigrutenspain.com^
 DOMAIN,||hurttoddlecompletely.com^
@@ -634963,7 +635037,6 @@ DOMAIN,||immersionpelletsuffocate.com^
 DOMAIN,||immersiveaudiotheaters.com^
 DOMAIN,||immo-datahost.com^
 DOMAIN,||immo-news24.de^
-DOMAIN,||immobilien-verwaltung-walter.de^
 DOMAIN,||immortaltop.de^
 DOMAIN,||immotecta.de^
 DOMAIN,||imo-energie.com^
@@ -635199,6 +635272,7 @@ DOMAIN,||inputspecimen.com^
 DOMAIN,||inquiriesserverecede.com^
 DOMAIN,||inquisitivestayits.com^
 DOMAIN,||inresalear.click^
+DOMAIN,||insafbookhouse.com^
 DOMAIN,||insanemighthorrified.com^
 DOMAIN,||insektnotdienst.at^
 DOMAIN,||inservinea.com^
@@ -635254,6 +635328,7 @@ DOMAIN,||instinctiveads.com^
 DOMAIN,||instinctperception52.com^
 DOMAIN,||instinctsharpsharp.com^
 DOMAIN,||institto.casa^
+DOMAIN,||institucionalltklab.com^
 DOMAIN,||instreet.cn^
 DOMAIN,||instrklang.com^
 DOMAIN,||instrumentenvinyl.com^
@@ -635295,6 +635370,7 @@ DOMAIN,||internetbusinesssolutionsblog.com^
 DOMAIN,||internetdefenseleague.org^
 DOMAIN,||internetlifemagazine.com^
 DOMAIN,||internetmedia.si^
+DOMAIN,||internetsearchservice.com^
 DOMAIN,||internetserchinkas.co^
 DOMAIN,||interoptika.hu^
 DOMAIN,||intersectionbegan.com^
@@ -635386,6 +635462,7 @@ DOMAIN,||ipru.ru^
 DOMAIN,||ipsoazr.icu^
 DOMAIN,||iptv-kaufen-germany.shop^
 DOMAIN,||iptvanbieter.at^
+DOMAIN,||iptvanbietere.de^
 DOMAIN,||iptvcolombia.com^
 DOMAIN,||iptvkaufen24.shop^
 DOMAIN,||ipuroangebote.com^
@@ -635443,6 +635520,7 @@ DOMAIN,||islerofitness.com^
 DOMAIN,||ism-capital.com^
 DOMAIN,||ism-trailer.com^
 DOMAIN,||ismlks.com^
+DOMAIN,||isnssdk.com^
 DOMAIN,||isoccerkit.com^
 DOMAIN,||isochemcontainer.com^
 DOMAIN,||isoclinalfractionateblue.com^
@@ -635450,6 +635528,7 @@ DOMAIN,||isocreator.org^
 DOMAIN,||isolatedfrockbox.com^
 DOMAIN,||isolierbecher.com^
 DOMAIN,||isolute.jp^
+DOMAIN,||isomeryfainly.rest^
 DOMAIN,||isoon.net^
 DOMAIN,||isoplac11.fr^
 DOMAIN,||israelmybeloved.com^
@@ -635741,6 +635820,7 @@ DOMAIN,||jdflmportexport.de^
 DOMAIN,||jdpoker.com^
 DOMAIN,||jdrmoveis.online^
 DOMAIN,||jdsportsoutlet.de^
+DOMAIN,||jdveivprxztqy.website^
 DOMAIN,||jeancuoatu.com^
 DOMAIN,||jeanneodds.com^
 DOMAIN,||jeansrabatt.de^
@@ -635867,6 +635947,7 @@ DOMAIN,||jn-recruitment.at^
 DOMAIN,||jncojeans.de^
 DOMAIN,||jndszs.com^
 DOMAIN,||jnews6.com^
+DOMAIN,||jnhosting.com^
 DOMAIN,||jnhwjyw.com^
 DOMAIN,||jnqv.top^
 DOMAIN,||jnwpzq.com^
@@ -636186,6 +636267,7 @@ DOMAIN,||junshizhanlue.com^
 DOMAIN,||juntacomercialleiloeiros.com^
 DOMAIN,||junyx9.ru^
 DOMAIN,||juragan69yes.com^
+DOMAIN,||juraragrabens.cfd^
 DOMAIN,||jusha.com^
 DOMAIN,||juslxp.com^
 DOMAIN,||justgoodsalt.com^
@@ -636748,11 +636830,13 @@ DOMAIN,||klimabonus2026.at^
 DOMAIN,||klimacare24.shop^
 DOMAIN,||klimagerat.com^
 DOMAIN,||klimatmas.com^
+DOMAIN,||klimkzuhp38rccme9h9we.rest^
 DOMAIN,||klimmotorrad.com^
 DOMAIN,||klimvopx-1.online^
 DOMAIN,||klimvopx-3.online^
 DOMAIN,||klingerdirndl.com^
 DOMAIN,||klinklan.us^
+DOMAIN,||kliwidqzknbyy.online^
 DOMAIN,||kljeywgu.xyz^
 DOMAIN,||klm-personal.net^
 DOMAIN,||klodrum.com^
@@ -637089,7 +637173,6 @@ DOMAIN,||lacostes.de^
 DOMAIN,||lacriavevaujours.fr^
 DOMAIN,||lacrisalide.net^
 DOMAIN,||lacrossegummistiefel.com^
-DOMAIN,||ladeeglulr.net^
 DOMAIN,||ladiesneeddate.com^
 DOMAIN,||ladiesnumeric.com^
 DOMAIN,||ladsus.com^
@@ -637188,7 +637271,6 @@ DOMAIN,||lasergravurprofi.com^
 DOMAIN,||laserpointeronline.de^
 DOMAIN,||laserschiesskino.at^
 DOMAIN,||lasertagarena-oftersheim.de^
-DOMAIN,||lashahib.net^
 DOMAIN,||lasikstation.com^
 DOMAIN,||lasportivaoutdoor.com^
 DOMAIN,||lasportivaoutlet.de^
@@ -637227,6 +637309,7 @@ DOMAIN,||lavatoryyourself.com^
 DOMAIN,||lavendearbeauty.de^
 DOMAIN,||lavender64369.com^
 DOMAIN,||lavi-lavi.com^
+DOMAIN,||lawgivetidyism.com^
 DOMAIN,||lawsfrequent.com^
 DOMAIN,||lawyer-feedot.ru^
 DOMAIN,||laxarmaturecliff.com^
@@ -637773,6 +637856,7 @@ DOMAIN,||loadbike.com^
 DOMAIN,||loading-delivery1.com^
 DOMAIN,||loadnode.cc^
 DOMAIN,||loan-quick-online.com^
+DOMAIN,||loanersblusher.click^
 DOMAIN,||loanforsuccess.com^
 DOMAIN,||loantrck.com^
 DOMAIN,||lobrecht.net^
@@ -638048,6 +638132,7 @@ DOMAIN,||lvfeikt.com^
 DOMAIN,||lvjtiaa.xyz^
 DOMAIN,||lvsptrack.com^
 DOMAIN,||lw1kkn78knnq9j.cyou^
+DOMAIN,||lwhhpj.cn^
 DOMAIN,||lwioqdkruqwo.com^
 DOMAIN,||lwlqsgr.cn^
 DOMAIN,||lwrnikzjpp.com^
@@ -638185,6 +638270,7 @@ DOMAIN,||mahsang.org^
 DOMAIN,||mahubraces.com^
 DOMAIN,||maikekloss.de^
 DOMAIN,||mail-generali.com^
+DOMAIN,||mail-verification.com^
 DOMAIN,||mail3x.com^
 DOMAIN,||mailboxleadsphone.com^
 DOMAIN,||mailbycloud.com^
@@ -638283,6 +638369,7 @@ DOMAIN,||manhwascan.net^
 DOMAIN,||manigliealzavetri.com^
 DOMAIN,||manisteenews.com^
 DOMAIN,||mannaton.com^
+DOMAIN,||manocreativa.com^
 DOMAIN,||manoelconta.com^
 DOMAIN,||manokskub.com^
 DOMAIN,||manoske.com^
@@ -638978,6 +639065,7 @@ DOMAIN,||mimhospeda.com^
 DOMAIN,||mimicpursuit.com^
 DOMAIN,||mimixiaoke.com^
 DOMAIN,||mimosashop.de^
+DOMAIN,||mimseelt.net^
 DOMAIN,||mimty.de^
 DOMAIN,||minasautopecas.com^
 DOMAIN,||minbarsynacmy.cyou^
@@ -639368,6 +639456,7 @@ DOMAIN,||moewe.app^
 DOMAIN,||mofaenterprises.com^
 DOMAIN,||moflin.net^
 DOMAIN,||mogolico.com^
+DOMAIN,||mogueyplinker.rest^
 DOMAIN,||mohieldeenpharmacy.com^
 DOMAIN,||moirapoh.com^
 DOMAIN,||mojakamagra.sk^
@@ -639408,6 +639497,7 @@ DOMAIN,||monexis.co^
 DOMAIN,||money-job.ru^
 DOMAIN,||moneymaiker.ru^
 DOMAIN,||moneyo.io^
+DOMAIN,||monicacherub.cyou^
 DOMAIN,||monidashi.cn^
 DOMAIN,||monido.de^
 DOMAIN,||monika-mueller-brennholzhandel.de^
@@ -639986,6 +640076,7 @@ DOMAIN,||nativesubscribe.pro^
 DOMAIN,||natsdecormore.com^
 DOMAIN,||nattelle.com^
 DOMAIN,||natur-brennholz.de^
+DOMAIN,||naturacapsplus.com^
 DOMAIN,||naturacare360.com^
 DOMAIN,||naturaflame.com^
 DOMAIN,||naturalaspossiblemom.com^
@@ -640055,7 +640146,6 @@ DOMAIN,||needtohike.com^
 DOMAIN,||needyoudate.com^
 DOMAIN,||neeview.org^
 DOMAIN,||negarehgallery.com^
-DOMAIN,||negateacted.com^
 DOMAIN,||negationincriminate.com^
 DOMAIN,||nehopalliance.org^
 DOMAIN,||neighborstucker.de^
@@ -640178,6 +640268,7 @@ DOMAIN,||newshopmarket.com^
 DOMAIN,||newsin24h.com^
 DOMAIN,||newsletterjet.com^
 DOMAIN,||newsmovie.ru^
+DOMAIN,||newspaper65.com^
 DOMAIN,||newspol.pl^
 DOMAIN,||newsroomlabss.com^
 DOMAIN,||newstarads.com^
@@ -640299,6 +640390,7 @@ DOMAIN,||nlnbkdu.in^
 DOMAIN,||nloia.shop^
 DOMAIN,||nlvgxr.xyz^
 DOMAIN,||nlynelly.com^
+DOMAIN,||nmebcuabzji.in^
 DOMAIN,||nms-stmichael.at^
 DOMAIN,||nmsbaseball.com^
 DOMAIN,||nndzsw.com^
@@ -640639,6 +640731,7 @@ DOMAIN,||oceanmama.ca^
 DOMAIN,||oceantwirl.com^
 DOMAIN,||oceanvillagesouthampton.com^
 DOMAIN,||ocevashop.de^
+DOMAIN,||ocigortfddmnm.site^
 DOMAIN,||ocimahi.com^
 DOMAIN,||ocjoftgcacu.in^
 DOMAIN,||ockqilocv.com^
@@ -640740,6 +640833,7 @@ DOMAIN,||ogai-store.com^
 DOMAIN,||ogfli633terj4c7en9viiulgiexx1ttghm3.cyou^
 DOMAIN,||oggda.com^
 DOMAIN,||ogidoil.us^
+DOMAIN,||ogj.cc^
 DOMAIN,||oglalavoodoo.world^
 DOMAIN,||oglus.de^
 DOMAIN,||ogqazmavtga.com^
@@ -640760,6 +640854,7 @@ DOMAIN,||ohpollydeutschland.de^
 DOMAIN,||ohscprts.com^
 DOMAIN,||ohsosavvymom.com^
 DOMAIN,||ohtoxlkm.com^
+DOMAIN,||ohv.cc^
 DOMAIN,||oil-direkt.de^
 DOMAIN,||oilembargo40.org^
 DOMAIN,||oilexa.de^
@@ -640777,7 +640872,6 @@ DOMAIN,||ojrbibibynq66y58k4h4on9.cyou^
 DOMAIN,||ojszufav.com^
 DOMAIN,||ok3p32vy55xz4j6irln4fybyee7.cyou^
 DOMAIN,||okayanalytics.com^
-DOMAIN,||okayarab.com^
 DOMAIN,||okazaki.cc^
 DOMAIN,||okbf1j5f.com^
 DOMAIN,||okdvtupaha.com^
@@ -641085,6 +641179,7 @@ DOMAIN,||orca-slicer.net^
 DOMAIN,||orca-slicer.org^
 DOMAIN,||orca-slicerr.com^
 DOMAIN,||orcaslice.com^
+DOMAIN,||orcaslicer.ai^
 DOMAIN,||orcaslicer.app^
 DOMAIN,||orcaslicer.cn^
 DOMAIN,||orcaslicer.co^
@@ -641261,6 +641356,7 @@ DOMAIN,||outrageousostentatiousdefiant.com^
 DOMAIN,||outrepublicanshelf.com^
 DOMAIN,||outsidewithhold.com^
 DOMAIN,||outsizedchuckupthespongecrime.com^
+DOMAIN,||ouweessougleji.net^
 DOMAIN,||ouyaoxiazai.com^
 DOMAIN,||ov83pnwrx4vnh4b7.cyou^
 DOMAIN,||ovalestore.com^
@@ -641293,6 +641389,7 @@ DOMAIN,||owalaofficialstore.com^
 DOMAIN,||owalasale.de^
 DOMAIN,||owhvucpibo.com^
 DOMAIN,||owjswdks.shop^
+DOMAIN,||owkqueemctqaz.online^
 DOMAIN,||owlfolk.com^
 DOMAIN,||owllotus.org^
 DOMAIN,||ownbricks.com^
@@ -641668,6 +641765,7 @@ DOMAIN,||personalcontrol-room.com^
 DOMAIN,||personalfinanceshacks.me^
 DOMAIN,||personifyallege.com^
 DOMAIN,||persunshop.de^
+DOMAIN,||perukekeeks.com^
 DOMAIN,||pervoevtoroe.ru^
 DOMAIN,||peryshop.com^
 DOMAIN,||peshanga.com^
@@ -641782,6 +641880,7 @@ DOMAIN,||phewcutlet.com^
 DOMAIN,||phgermany.com^
 DOMAIN,||phgov.cc^
 DOMAIN,||phicomm.me^
+DOMAIN,||phidiacpodetia.com^
 DOMAIN,||philippsthomas.com^
 DOMAIN,||philosophicalengineer.com^
 DOMAIN,||phitenmy.com^
@@ -641992,6 +642091,7 @@ DOMAIN,||pmensrl.cn^
 DOMAIN,||pmiwdc.org^
 DOMAIN,||pmndbsjd.site^
 DOMAIN,||pmpbwxdw.shop^
+DOMAIN,||pmrjveyv.com^
 DOMAIN,||pmtinnova.com^
 DOMAIN,||pmvlwjy.cn^
 DOMAIN,||pmwzuf567glojz.cyou^
@@ -642087,7 +642187,6 @@ DOMAIN,||poolchlorrabatt.com^
 DOMAIN,||poolcleaningfortmyersfl.com^
 DOMAIN,||pooldayshop.shop^
 DOMAIN,||pooldealsus.com^
-DOMAIN,||poolgearclearance.com^
 DOMAIN,||poolheaterpump.com^
 DOMAIN,||poollogin.com^
 DOMAIN,||poolsaunasupply.com^
@@ -642261,6 +642360,7 @@ DOMAIN,||priceburden.com^
 DOMAIN,||pricecardboardtractor.com^
 DOMAIN,||pricefab.com^
 DOMAIN,||priceslash.shop^
+DOMAIN,||pricklywolf.com^
 DOMAIN,||pridesaunaclub.com^
 DOMAIN,||prikoly2016.ru^
 DOMAIN,||prima-sport.de^
@@ -642299,7 +642399,6 @@ DOMAIN,||privategame.xyz^
 DOMAIN,||privnetads.com^
 DOMAIN,||priyochattogram.com^
 DOMAIN,||prizedays.com^
-DOMAIN,||prmlkpljeh.xyz^
 DOMAIN,||prmobiles.com^
 DOMAIN,||pro.cn^
 DOMAIN,||pro.de^
@@ -642427,7 +642526,6 @@ DOMAIN,||ps7894.com^
 DOMAIN,||psaudous.com^
 DOMAIN,||psaugourtauy.com^
 DOMAIN,||psauwaun.com^
-DOMAIN,||psbraga.pt^
 DOMAIN,||pseenseechoo.net^
 DOMAIN,||pseintpro.com^
 DOMAIN,||pseintpro.net^
@@ -642738,6 +642836,7 @@ DOMAIN,||quigo.com^
 DOMAIN,||quiltblazing.com^
 DOMAIN,||quiltquick.com^
 DOMAIN,||quinporn.com^
+DOMAIN,||quintarbustian.cyou^
 DOMAIN,||quintessenceauto.com^
 DOMAIN,||quiplease.com^
 DOMAIN,||quirk5.com^
@@ -643153,6 +643252,7 @@ DOMAIN,||reittrendstore.com^
 DOMAIN,||reitz-handel.de^
 DOMAIN,||rejgroups.com^
 DOMAIN,||rek.mobi^
+DOMAIN,||rekjvrbsxxt.com^
 DOMAIN,||reklam3.net^
 DOMAIN,||reklam9.com^
 DOMAIN,||reklama.network^
@@ -643444,6 +643544,7 @@ DOMAIN,||rivierewhimsey.com^
 DOMAIN,||rivne.space^
 DOMAIN,||rivorna.de^
 DOMAIN,||rixie-kauf.com^
+DOMAIN,||riyalsoboists.cyou^
 DOMAIN,||riyanfashion.com^
 DOMAIN,||rjmetrics.com^
 DOMAIN,||rjtransportsolutionsllc.com^
@@ -643454,6 +643555,7 @@ DOMAIN,||rkkvq.com^
 DOMAIN,||rkn3.net^
 DOMAIN,||rktpo.cyou^
 DOMAIN,||rkunus.cloud^
+DOMAIN,||rkutszmusqvqu.online^
 DOMAIN,||rkw-gmbh.de^
 DOMAIN,||rljjt.cn^
 DOMAIN,||rlrt.ru^
@@ -643509,7 +643611,6 @@ DOMAIN,||rockporttr.com^
 DOMAIN,||rockportzapatos.com^
 DOMAIN,||rod-tek.com^
 DOMAIN,||rod-wheels.de^
-DOMAIN,||rof77skt5zo0.com^
 DOMAIN,||rogahn.net^
 DOMAIN,||rogence.co^
 DOMAIN,||rohc1un21kppvkynk5fkn.cyou^
@@ -643636,6 +643737,7 @@ DOMAIN,||rtieej.buzz^
 DOMAIN,||rtjthgjnwetghf39.top^
 DOMAIN,||rtkgfggl.shop^
 DOMAIN,||rtlf.de^
+DOMAIN,||rtlruevcebmkzb.com^
 DOMAIN,||rtr2perf1.com^
 DOMAIN,||rtr2perf10.com^
 DOMAIN,||rtr2perf11.com^
@@ -643730,6 +643832,7 @@ DOMAIN,||rx247rx.com^
 DOMAIN,||rxapothekefursie.com^
 DOMAIN,||rxi4wbeji79uwv44vqi.cyou^
 DOMAIN,||rxswz.com^
+DOMAIN,||rxtmacovshgri.online^
 DOMAIN,||ryadslieblingsshop.de^
 DOMAIN,||ryderwearjapan.com^
 DOMAIN,||ryderwearjapann.com^
@@ -643935,6 +644038,7 @@ DOMAIN,||sattelstutzen.com^
 DOMAIN,||saturdayobliterateconservation.com^
 DOMAIN,||satzteile.de^
 DOMAIN,||saubereautoteile.com^
+DOMAIN,||saudemutuo.com^
 DOMAIN,||sauna4home.de^
 DOMAIN,||saunajctoydrive.org^
 DOMAIN,||saunakabine.ch^
@@ -644003,6 +644107,7 @@ DOMAIN,||sche.de^
 DOMAIN,||schedfi.com^
 DOMAIN,||scheller-lanz-ersatzteile.de^
 DOMAIN,||schellkredit.com^
+DOMAIN,||schemerthraves.cfd^
 DOMAIN,||schickherren.com^
 DOMAIN,||schiffbootsteile.com^
 DOMAIN,||schildbaum-gartencenter.de^
@@ -644063,6 +644168,7 @@ DOMAIN,||sciencehub.online^
 DOMAIN,||scientificsneeze.com^
 DOMAIN,||scieriesaugues.de^
 DOMAIN,||scificatholic.com^
+DOMAIN,||scirpusacequia.com^
 DOMAIN,||scjpqut.cn^
 DOMAIN,||scoledecup.com^
 DOMAIN,||sconesmaile.com^
@@ -644128,6 +644234,7 @@ DOMAIN,||seasonsbeauty.de^
 DOMAIN,||seatrackingdomain.com^
 DOMAIN,||sebagodeckshoesireland.com^
 DOMAIN,||sebastian-stenzel.de^
+DOMAIN,||sebundydis.com^
 DOMAIN,||secondome.com^
 DOMAIN,||seconominative.com^
 DOMAIN,||secretcryptos.com^
@@ -644559,7 +644666,6 @@ DOMAIN,||silverqueenrewards.com^
 DOMAIN,||silverqueentreasm.com^
 DOMAIN,||simba-digital.com^
 DOMAIN,||simex24shop.com^
-DOMAIN,||simlzlkutweha.website^
 DOMAIN,||simonbois.de^
 DOMAIN,||simple-isl.com^
 DOMAIN,||simplecircle.net^
@@ -644862,7 +644968,6 @@ DOMAIN,||sogousoft.com^
 DOMAIN,||sogousrf.net^
 DOMAIN,||sohigmbh.com^
 DOMAIN,||sohlenlos.com^
-DOMAIN,||soideverteilung.com^
 DOMAIN,||sojakerzen.com^
 DOMAIN,||sokdikksiiefgsdf.cyou^
 DOMAIN,||sola55.online^
@@ -645101,6 +645206,7 @@ DOMAIN,||splendorsolar.shop^
 DOMAIN,||splendris-pharmaceuticals.de^
 DOMAIN,||splima.de^
 DOMAIN,||spnut.com^
+DOMAIN,||spodesharpie.com^
 DOMAIN,||sponge.sk^
 DOMAIN,||spongesalt.com^
 DOMAIN,||sponsorlink.nl^
@@ -645184,7 +645290,6 @@ DOMAIN,||srksbbbh.com^
 DOMAIN,||srmdata-us.com^
 DOMAIN,||srmsaleskpi.com^
 DOMAIN,||srprisk.com^
-DOMAIN,||srqck1.com^
 DOMAIN,||srtuiyhuali.at^
 DOMAIN,||srv43.ru^
 DOMAIN,||srv431.com^
@@ -645398,6 +645503,7 @@ DOMAIN,||storeslope.com^
 DOMAIN,||storesportsinggoods.com^
 DOMAIN,||storkwild.com^
 DOMAIN,||story-news.com^
+DOMAIN,||stpenta.xyz^
 DOMAIN,||stpremorques.com^
 DOMAIN,||straat-vlaanderen.nl^
 DOMAIN,||strabenmotorrad.com^
@@ -645495,6 +645601,8 @@ DOMAIN,||subsplit.pl^
 DOMAIN,||subsworker.bid^
 DOMAIN,||subtleenergies.xyz^
 DOMAIN,||subtlelady.com^
+DOMAIN,||subwayseawans.cfd^
+DOMAIN,||sucessosite.com^
 DOMAIN,||sucksgarde.info^
 DOMAIN,||sucm.com^
 DOMAIN,||suddenlyany.com^
@@ -645532,6 +645640,7 @@ DOMAIN,||sundayscrewinsulting.com^
 DOMAIN,||sunflowerbright106.io^
 DOMAIN,||sunkosmetikschule.de^
 DOMAIN,||sunlitee.com^
+DOMAIN,||sunnahnaturalfood.com^
 DOMAIN,||sunnicate.com^
 DOMAIN,||sunny-kids.de^
 DOMAIN,||sunnybutton.me^
@@ -645767,6 +645876,7 @@ DOMAIN,||tailscale-secure.digital^
 DOMAIN,||taipeidigital.com^
 DOMAIN,||taiqingjiu.com^
 DOMAIN,||taitroupe.com^
+DOMAIN,||tajesjupes.rest^
 DOMAIN,||tajir.la^
 DOMAIN,||takebad1.com^
 DOMAIN,||takethatad.com^
@@ -646010,6 +646120,7 @@ DOMAIN,||terea-polen.is^
 DOMAIN,||termalescortg.xyz^
 DOMAIN,||termvb.xyz^
 DOMAIN,||terra-livret.com^
+DOMAIN,||terracereads.com^
 DOMAIN,||terraclicks.com^
 DOMAIN,||terrafirmagreg.com^
 DOMAIN,||terrafirmagreg.org^
@@ -646378,6 +646489,7 @@ DOMAIN,||tmeamf.com^
 DOMAIN,||tmeamg.com^
 DOMAIN,||tmeamh.com^
 DOMAIN,||tmkunstinberkersheim.de^
+DOMAIN,||tmkvimjxvhmnv.com^
 DOMAIN,||tmn.today^
 DOMAIN,||tmtwnit.com^
 DOMAIN,||tmwbszn.icu^
@@ -646447,6 +646559,7 @@ DOMAIN,||tomsat.at^
 DOMAIN,||tomsdimsum.com^
 DOMAIN,||tomsschuhewien.at^
 DOMAIN,||tomteuer.de^
+DOMAIN,||tomuaalso.com^
 DOMAIN,||ton-form-color.com^
 DOMAIN,||tonadx.com^
 DOMAIN,||tondeusediscount.com^
@@ -646650,6 +646763,7 @@ DOMAIN,||trackpush.com^
 DOMAIN,||tracksfreezingdomestic.com^
 DOMAIN,||trackship-dhl.com^
 DOMAIN,||trackstering.com^
+DOMAIN,||tracksunrise.com^
 DOMAIN,||tracktor.me^
 DOMAIN,||trackup.website^
 DOMAIN,||trackuu.cloud^
@@ -646767,6 +646881,7 @@ DOMAIN,||travtjansten.se^
 DOMAIN,||traxzila.net^
 DOMAIN,||trckswrm.com^
 DOMAIN,||trcktoday.com^
+DOMAIN,||treasurealerts.com^
 DOMAIN,||treasureeshop.de^
 DOMAIN,||treasurypool-nado.xyz^
 DOMAIN,||treasurypool-spectra.xyz^
@@ -646809,6 +646924,7 @@ DOMAIN,||trimzy.de^
 DOMAIN,||trinitaires.com^
 DOMAIN,||trinkbegleiter.shop^
 DOMAIN,||trinkflasche-shop.de^
+DOMAIN,||trionsaude.com^
 DOMAIN,||tripadelicashop.com^
 DOMAIN,||tripletgames.com^
 DOMAIN,||triptistore.de^
@@ -646964,6 +647080,7 @@ DOMAIN,||tundevelluckeed.com^
 DOMAIN,||tunepart.com^
 DOMAIN,||tuninglinie.de^
 DOMAIN,||tuobeng.net^
+DOMAIN,||tuparaquagglepanaka.cfd^
 DOMAIN,||tupexbaby.com^
 DOMAIN,||tuplzt.xyz^
 DOMAIN,||tupperwareeu.shop^
@@ -647000,6 +647117,7 @@ DOMAIN,||tuxedoarbourannouncement.com^
 DOMAIN,||tuxguitar.org^
 DOMAIN,||tuyasmartapp.com^
 DOMAIN,||tuzigiri.com^
+DOMAIN,||tuzysafefejydi.com^
 DOMAIN,||tv-ads.ru^
 DOMAIN,||tv-longzhu-online.com^
 DOMAIN,||tv-tradingview.net^
@@ -647025,6 +647143,7 @@ DOMAIN,||twerlab.shop^
 DOMAIN,||twezugabvd.com^
 DOMAIN,||twgswz.com^
 DOMAIN,||twichtracker.com^
+DOMAIN,||twilletta.com^
 DOMAIN,||twinbusch.net^
 DOMAIN,||twingly.com^
 DOMAIN,||twinklefemale.com^
@@ -647179,6 +647298,7 @@ DOMAIN,||un22yjchcln2cvp4tpwwyic97b5.cyou^
 DOMAIN,||unakiterefall.shop^
 DOMAIN,||unalbilgisayar.com^
 DOMAIN,||unangryrouleau.com^
+DOMAIN,||unbeingoutlies.rest^
 DOMAIN,||unbruteniblike.cyou^
 DOMAIN,||uncernedasesiumw.org^
 DOMAIN,||uncessinic.com^
@@ -647203,6 +647323,7 @@ DOMAIN,||underwritethis.com^
 DOMAIN,||undiantogel.com^
 DOMAIN,||undley.de^
 DOMAIN,||undockerinize.com^
+DOMAIN,||unedgedlamdavend.cyou^
 DOMAIN,||unequaledexchange.com^
 DOMAIN,||unetall.com^
 DOMAIN,||unexpectedcambridgespotlight.com^
@@ -647282,7 +647403,6 @@ DOMAIN,||unzerfinanzpro.de^
 DOMAIN,||uo12.com^
 DOMAIN,||up2sales.de^
 DOMAIN,||upap-papu.post^
-DOMAIN,||upcurlsreid.website^
 DOMAIN,||update-wps.com^
 DOMAIN,||updated.com^
 DOMAIN,||updateenow.com^
@@ -647388,6 +647508,7 @@ DOMAIN,||uxf6gkki26h8hx8p49885e.cyou^
 DOMAIN,||uxi9f4pxvmvzhf.cyou^
 DOMAIN,||uyoungdiy.com^
 DOMAIN,||uyt4.com^
+DOMAIN,||uytlelkndbwmy.site^
 DOMAIN,||uzct.top^
 DOMAIN,||uzmajafar.me^
 DOMAIN,||uzmanreklam.com^
@@ -647529,6 +647650,7 @@ DOMAIN,||velamostore.com^
 DOMAIN,||velcome-club.com^
 DOMAIN,||velcome-slot-club.com^
 DOMAIN,||velenza.de^
+DOMAIN,||velmorantia.com^
 DOMAIN,||velniqs.com^
 DOMAIN,||velogonshik.org^
 DOMAIN,||velorawellnessshop.com^
@@ -647605,6 +647727,7 @@ DOMAIN,||vetlmpwz.shop^
 DOMAIN,||vewear.shop^
 DOMAIN,||vezwex.com^
 DOMAIN,||vf89krpvny7zmnbt384621.cyou^
+DOMAIN,||vfcc8uc3m1mpmt6.rest^
 DOMAIN,||vfeb938f3k2wtw6vi5.cyou^
 DOMAIN,||vfgtb.com^
 DOMAIN,||vfhkljw5f6ss.com^
@@ -647900,6 +648023,7 @@ DOMAIN,||vostplusdrugs.com^
 DOMAIN,||vot.media^
 DOMAIN,||votdengi.club^
 DOMAIN,||voupsauk.com^
+DOMAIN,||vouribere.com^
 DOMAIN,||vow.foundation^
 DOMAIN,||vowajafonijove.com^
 DOMAIN,||vox-kasino-online.de^
@@ -648398,6 +648522,7 @@ DOMAIN,||white-call.com^
 DOMAIN,||whiteippcode.com^
 DOMAIN,||whitemagic.jp^
 DOMAIN,||whitemaincode.com^
+DOMAIN,||whiteningdream.com^
 DOMAIN,||whoadamn.com^
 DOMAIN,||whoinasmuch.com^
 DOMAIN,||whol1.top^
@@ -648523,6 +648648,7 @@ DOMAIN,||winterflashsale.club^
 DOMAIN,||winterholt.com^
 DOMAIN,||winterkraft.de^
 DOMAIN,||winterrowd.com^
+DOMAIN,||wintersfluxivesalify.cyou^
 DOMAIN,||wintlelink.digital^
 DOMAIN,||wintopia-online.de^
 DOMAIN,||wireboard.io^
@@ -648571,7 +648697,6 @@ DOMAIN,||wnt-s0me-push.net^
 DOMAIN,||wnyherp.org^
 DOMAIN,||wo0f-woof.net^
 DOMAIN,||wo1990.com^
-DOMAIN,||woaglulipsud.net^
 DOMAIN,||wobasolar-energie.com^
 DOMAIN,||wobeg.com^
 DOMAIN,||wociyu.com^
@@ -648771,7 +648896,6 @@ DOMAIN,||x2313.com^
 DOMAIN,||x2341.com^
 DOMAIN,||x241779.cc^
 DOMAIN,||x241781.cc^
-DOMAIN,||x241795.cc^
 DOMAIN,||x241796.cc^
 DOMAIN,||x241797.cc^
 DOMAIN,||x241798.cc^
@@ -649052,12 +649176,14 @@ DOMAIN,||xd456.xyz^
 DOMAIN,||xddzshop.com^
 DOMAIN,||xdmgwctese.com^
 DOMAIN,||xdns.asia^
+DOMAIN,||xe9plzebu.com^
 DOMAIN,||xellon.xin^
 DOMAIN,||xemsexmy.org^
 DOMAIN,||xeniapublicity.com^
 DOMAIN,||xenopharma-xp.com^
 DOMAIN,||xenuhetus.com^
 DOMAIN,||xeodis.com^
+DOMAIN,||xeoxif5772r169kr4kekm7t3.cfd^
 DOMAIN,||xerofootwearuk.com^
 DOMAIN,||xeroshoesaustralia.com^
 DOMAIN,||xeroshoesnz.com^
@@ -649290,7 +649416,7 @@ DOMAIN,||xxba.cc^
 DOMAIN,||xxdongfa.com^
 DOMAIN,||xxgslt.com^
 DOMAIN,||xxmh456.com^
-DOMAIN,||xxmh846.com^
+DOMAIN,||xxmh704.com^
 DOMAIN,||xxmi.org^
 DOMAIN,||xxniln.xyz^
 DOMAIN,||xxphims.blog^
@@ -649327,8 +649453,8 @@ DOMAIN,||xyb942s.click^
 DOMAIN,||xycmdlau.shop^
 DOMAIN,||xydtools.com^
 DOMAIN,||xyhswz.com^
-DOMAIN,||xylenolshivahs.com^
 DOMAIN,||xylofy.com^
+DOMAIN,||xyloylhic.rest^
 DOMAIN,||xypthe.com^
 DOMAIN,||xyuyang.com^
 DOMAIN,||xz97iyiiiot3x7fo.cyou^
@@ -649387,6 +649513,7 @@ DOMAIN,||yaomuzhubao.com^
 DOMAIN,||yapstermarline.top^
 DOMAIN,||yassine-bounou.com^
 DOMAIN,||yazjyvd.shop^
+DOMAIN,||ybjagpyrwckaf.site^
 DOMAIN,||ybjje1965kf5nxzbg.cyou^
 DOMAIN,||ybz1jsblbv.com^
 DOMAIN,||yc8c7fpjfci6kz53ivyb.cyou^
@@ -649519,7 +649646,6 @@ DOMAIN,||yourpromooffer.com^
 DOMAIN,||yourshoppingkart.com^
 DOMAIN,||yoursolarfuture.com^
 DOMAIN,||yourstat.com^
-DOMAIN,||yourtreedition.com^
 DOMAIN,||yourvm-a.online^
 DOMAIN,||yourvm-c.online^
 DOMAIN,||yousaytoo.com^
@@ -649552,6 +649678,7 @@ DOMAIN,||ytelegram.com^
 DOMAIN,||ytimg2.com^
 DOMAIN,||ytmorphe.com^
 DOMAIN,||ytrack11.com^
+DOMAIN,||ytsvoulejpurn.space^
 DOMAIN,||ytv-viewing-logs.com^
 DOMAIN,||ytvancedpro.com^
 DOMAIN,||yuanmengbi.com^
@@ -649723,6 +649850,7 @@ DOMAIN,||zetko-waren.de^
 DOMAIN,||zety.de^
 DOMAIN,||zeveau.com^
 DOMAIN,||zf97x7hgi8gm8u.cyou^
+DOMAIN,||zfqqozlikqwdd.online^
 DOMAIN,||zgdshoes.com^
 DOMAIN,||zgnzxm.com^
 DOMAIN,||zgystsd.com^
@@ -649907,9 +650035,9 @@ DOMAIN,||zztxr.cn^
 DOMAIN,||zzycj.com^
 DOMAIN,||zzyud.com^
 DOMAIN,||zzz-event.com^
-DOMAIN,! Checksum: LpCRaxBM5mh4kjwMX84vuw
+DOMAIN,! Checksum: fn1/guyb51uGY4wOb0WQTA
 DOMAIN,! Title: Easylist Cookie List
-IP-CIDR6,! Last modified: 2026-12-19 02:35 UTC
+IP-CIDR6,! Last modified: 2026-12-19 10:35 UTC
 DOMAIN,! Expires: 9 days (update frequency)
 DOMAIN,! License: http://creativecommons.org/licenses/by/3.0/
 DOMAIN,! Please report any unblocked content or problems by email or in our forums
@@ -651240,6 +651368,7 @@ DOMAIN,lucidsamples.com###blocksplash
 DOMAIN,ab-biotics.com###bloquar_web
 DOMAIN,marketplace.china-crunch.com###bls_cookie
 DOMAIN,airfleets.net###blur
+DOMAIN,bynogame.com###bngCookie
 DOMAIN,afootballreport.com###botnot
 DOMAIN,helitecnics.com###botonfooter
 DOMAIN,neilpatel.com###bottom-bar
@@ -659332,10 +659461,10 @@ DOMAIN,@@||rambox.app/wp-content/plugins/complianz-gdpr/$~third-party
 DOMAIN,@@||vesmir.cz/components/eu_cookie/$script
 DOMAIN,@@||vulcangas.com^*/cookie-notice/$script
 @@||WEBTV.STOFA.DK/PUBLIC/JS/COOKIE-BANNER.$SCRIPT,~third-party
-DOMAIN,! Checksum: ziszwznk8bjHOQIlzJ/9uQ
-DOMAIN,! Version: 202612190402
+DOMAIN,! Checksum: ilH6lE3dBVeUtTtm/YvQ4g
+DOMAIN,! Version: 202612191121
 DOMAIN,! Title: EasyList China
-IP-CIDR6,! Last modified: 19 Dec 2026 04:02 UTC
+IP-CIDR6,! Last modified: 19 Dec 2026 11:21 UTC
 DOMAIN,! Expires: 1 days (update frequency)
 DOMAIN,! Homepage: https://github.com/easylist/easylistchina/
 DOMAIN,! EasyList China subscription
@@ -659752,9 +659881,8 @@ DOMAIN,||154.7.80.158^
 DOMAIN,||194.59.220.161^
 DOMAIN,||205.209.138.102^
 DOMAIN,||23.231.151.252^
-DOMAIN,||xe9plzebu.com^
-DOMAIN,||9ckex7lxg.com^
-DOMAIN,||newspaper65.com^
+DOMAIN,||qrh7yf3hj.com^
+DOMAIN,||2s834jr0a.com^
 DOMAIN,||rrunion.com^$third-party
 DOMAIN,||1133.cc^$third-party
 DOMAIN,||1188.com^$third-party
@@ -667223,7 +667351,9 @@ DOMAIN,||18comic.*/media/albums/*?$media
 DOMAIN,!#2
 DOMAIN,!#3
 DOMAIN,!#4hu.tv
-DOMAIN,||cszpra.com^*.gif
+DOMAIN,||blossomfx.cn^
+DOMAIN,||qhdjhsc.com^
+DOMAIN,||tskmnawb.com^
 DOMAIN,!#58.com
 DOMAIN,58.com###rightRetui
 DOMAIN,58.com##.S_table_ding_box
@@ -667753,7 +667883,7 @@ DOMAIN,! Title: AdGuard DNS filter
 ! DESCRIPTION: FILTER COMPOSED OF SEVERAL OTHER FILTERS (ADGUARD BASE FILTER,Tracking Protection filter
 DOMAIN,! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 DOMAIN,! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-IP-CIDR6,! Last modified: 2026-12-19T04:09:43.176Z
+IP-CIDR6,! Last modified: 2026-12-19T10:08:19.353Z
 DOMAIN,! Compiled by @adguard/hostlist-compiler v2.1.0
 DOMAIN,! Source name: AdGuard Base filter ad servers
 DOMAIN,! Source: https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt
@@ -668907,59 +669037,36 @@ DOMAIN,tototix.gif
 DOMAIN,! Source name: EasyList ad servers
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt
 DOMAIN,! Non-flagged (Generic blocks)
-DOMAIN,||aamtsayh.com^
-DOMAIN,||apresemboss.click^
-DOMAIN,||bekkowakenspantoon.cyou^
-DOMAIN,||bgtwknxqlpp.com^
-DOMAIN,||cassglutter.com^
-DOMAIN,||celtismbenny.rest^
-DOMAIN,||clmwwmzceoswb.website^
-DOMAIN,||cykifekaponufu.com^
-DOMAIN,||daimielkibitka.click^
+DOMAIN,||2ykctmy6vupeigykz52xmcgojru8mpok86.cfd^
+DOMAIN,||81pgjxnqp1ftiqwvvh1gl.rest^
+DOMAIN,||bayeddoubter.rest^
+DOMAIN,||burliessowl.rest^
+DOMAIN,||conamedpycnid.cyou^
+DOMAIN,||crunkwallaby.com^
 DOMAIN,||daleelerah.info
-DOMAIN,||depucelaisled.rest^
-DOMAIN,||dismitflux.com^
-DOMAIN,||ecpjknx5ukywjt89y4zhv.cfd^
-DOMAIN,||fnhsrjzaemzhi.online^
 DOMAIN,||get-me-wow.
-DOMAIN,||heuchszelkovareships.cfd^
-DOMAIN,||htintbxouyagj.space^
-DOMAIN,||jdveivprxztqy.website^
-DOMAIN,||klimkzuhp38rccme9h9we.rest^
-DOMAIN,||kliwidqzknbyy.online^
-DOMAIN,||loanersblusher.click^
-DOMAIN,||monicacherub.cyou^
-DOMAIN,||nmebcuabzji.in^
-DOMAIN,||ocigortfddmnm.site^
-DOMAIN,||owkqueemctqaz.online^
-DOMAIN,||perukekeeks.com^
-DOMAIN,||phidiacpodetia.com^
-DOMAIN,||rkutszmusqvqu.online^
-DOMAIN,||rtlruevcebmkzb.com^
-DOMAIN,||rxtmacovshgri.online^
-DOMAIN,||schemerthraves.cfd^
-DOMAIN,||scirpusacequia.com^
-DOMAIN,||sebundydis.com^
-DOMAIN,||spodesharpie.com^
-DOMAIN,||tmkvimjxvhmnv.com^
-DOMAIN,||tomuaalso.com^
-DOMAIN,||tuparaquagglepanaka.cfd^
-DOMAIN,||tuzysafefejydi.com^
-DOMAIN,||twilletta.com^
-DOMAIN,||unbeingoutlies.rest^
-DOMAIN,||uytlelkndbwmy.site^
-DOMAIN,||wintersfluxivesalify.cyou^
-DOMAIN,||ybjagpyrwckaf.site^
-DOMAIN,||ytsvoulejpurn.space^
-DOMAIN,||zfqqozlikqwdd.online^
+DOMAIN,||grizardskatingtelomic.cfd^
+DOMAIN,||gzfnufobve.com^
+DOMAIN,||nickiemoolschester.cyou^
+DOMAIN,||okeacrawlbefancy.cyou^
+DOMAIN,||pagazqoxgn.de^
+DOMAIN,||reefspt.com^
+DOMAIN,||sapolendu.com^
+DOMAIN,||shiplapcoign.cyou^
+DOMAIN,||snailycervus.com^
+DOMAIN,||stithbasso.com^
+DOMAIN,||summityvigia.cfd^
+DOMAIN,||tamponhunkers.rest^
+DOMAIN,||teamedzapas.com^
+DOMAIN,||trypanprotyl.cyou^
+DOMAIN,||unwayedludian.cyou^
+DOMAIN,||xgjzmdjo.com^
 DOMAIN,! Anti-drainer eth phishing
 DOMAIN,! $document blocks
 DOMAIN,!! Third-party
 DOMAIN,! Chinese google (https://github.com/easylist/easylist/issues/15643)
 DOMAIN,! PopCash CNAME adservers: dont report duplicates
 DOMAIN,! ad-shield https://github.com/uBlockOrigin/uAssets/issues/26681
-DOMAIN,||tracksunrise.com^
-DOMAIN,||treasurealerts.com^
 DOMAIN,! ad-shield https://github.com/List-KR/List-KR/pull/892
 DOMAIN,! Samsung/LG/Philips smart-TV ad domains
 DOMAIN,! IP addresses
