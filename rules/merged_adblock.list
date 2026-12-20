@@ -1,7 +1,7 @@
 #!/bin/bash
 # 聚合广告拦截规则 - Loon格式
-# 生成时间: 2026-12-20 16:57:51
-# 总规则数: 960308
+# 生成时间: 2026-12-20 21:11:33
+# 总规则数: 960365
 # 规则来源: 1Hosts (Lite), hBlock, Multi NORMAL, Fanboy-Cookiemonster, EasylistChina, AdGuardSDNSFilter, rejectAd, Advertising_Domain, Advertising
 
 DOMAIN,! Title: 1Hosts (Lite)
@@ -648531,9 +648531,9 @@ DOMAIN,||zztxr.cn^
 DOMAIN,||zzycj.com^
 DOMAIN,||zzyud.com^
 DOMAIN,||zzz-event.com^
-DOMAIN,! Checksum: i0ok3Z7xQBY9AFvdHUMm8w
+DOMAIN,! Checksum: qCK4b5DCjRZitCRLu/3xIA
 DOMAIN,! Title: Easylist Cookie List
-IP-CIDR6,! Last modified: 2026-12-20 10:35 UTC
+IP-CIDR6,! Last modified: 2026-12-20 20:00 UTC
 DOMAIN,! Expires: 9 days (update frequency)
 DOMAIN,! License: http://creativecommons.org/licenses/by/3.0/
 DOMAIN,! Please report any unblocked content or problems by email or in our forums
@@ -657957,10 +657957,10 @@ DOMAIN,@@||rambox.app/wp-content/plugins/complianz-gdpr/$~third-party
 DOMAIN,@@||vesmir.cz/components/eu_cookie/$script
 DOMAIN,@@||vulcangas.com^*/cookie-notice/$script
 @@||WEBTV.STOFA.DK/PUBLIC/JS/COOKIE-BANNER.$SCRIPT,~third-party
-DOMAIN,! Checksum: xRmNoXU3b2i4y37UHNGmOA
-DOMAIN,! Version: 202612201651
+DOMAIN,! Checksum: pwIl6Q/r2Fgv7bwiZrlzIA
+DOMAIN,! Version: 202612202102
 DOMAIN,! Title: EasyList China
-IP-CIDR6,! Last modified: 20 Dec 2026 16:51 UTC
+IP-CIDR6,! Last modified: 20 Dec 2026 21:02 UTC
 DOMAIN,! Expires: 1 days (update frequency)
 DOMAIN,! Homepage: https://github.com/easylist/easylistchina/
 DOMAIN,! EasyList China subscription
@@ -666374,7 +666374,7 @@ DOMAIN,! Title: AdGuard DNS filter
 ! DESCRIPTION: FILTER COMPOSED OF SEVERAL OTHER FILTERS (ADGUARD BASE FILTER,Tracking Protection filter
 DOMAIN,! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 DOMAIN,! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-IP-CIDR6,! Last modified: 2026-12-20T16:12:44.415Z
+IP-CIDR6,! Last modified: 2026-12-20T20:12:09.022Z
 DOMAIN,! Compiled by @adguard/hostlist-compiler v2.1.0
 DOMAIN,! Source name: AdGuard Base filter ad servers
 DOMAIN,! Source: https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt
@@ -667531,24 +667531,79 @@ DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easy
 DOMAIN,! Non-flagged (Generic blocks)
 DOMAIN,||2unhqt28xzu2ntoux6qn537e.rest^
 DOMAIN,||2vllyx1bv5b9toxu4tf3piinbzetpqr6tw9m.rest^
+DOMAIN,||32i45wr1r4v6qhrhyuxvkm7uz5xfu.cfd^
 DOMAIN,||5bgykhcejh4jlipmti187w5u.rest^
+DOMAIN,||agfejaexljwga.site^
+DOMAIN,||aoxsrfvveeota.online^
+DOMAIN,||ashilyrecipes.rest^
+DOMAIN,||bcoxzgmeaivqu.website^
 DOMAIN,||biikozklqlnpp.online^
+DOMAIN,||bokibugilubivo.com^
+DOMAIN,||boskhelper.cfd^
+DOMAIN,||btmfmxyaqusyv.site^
 DOMAIN,||byshudcnefyfp.space^
+DOMAIN,||ccvyaeinrfgbo.website^
+DOMAIN,||choulechakar.com^
+DOMAIN,||comlindef.cyou^
 DOMAIN,||daleelerah.info
+DOMAIN,||doblqsnahfzsr.space^
+DOMAIN,||drbwaqmjzeomt.site^
+DOMAIN,||dvblzvhbsdrwr.website^
+DOMAIN,||fibbedintines.com^
+DOMAIN,||fistedbecuiba.com^
+DOMAIN,||fvgrxersqkeyp.site^
 DOMAIN,||get-me-wow.
+DOMAIN,||gfvdmiqufwwxo.site^
 DOMAIN,||gsmssfqhivsvp.website^
+DOMAIN,||gwqqrqqpupvvm.site^
+DOMAIN,||gzselqjfidfow.site^
+DOMAIN,||hatrackneutralfrenzy.cyou^
 DOMAIN,||hexltentyos.com^
 DOMAIN,||hhroyznxehzfjmv7p19e4ljl4.cfd^
+DOMAIN,||ifjozxkophwco.website^
 DOMAIN,||ifrbfvevvkumw.site^
+DOMAIN,||imtlqjkizkswx.site^
+DOMAIN,||invhckqnhdbci.online^
+DOMAIN,||jfiorqwpim.de^
 DOMAIN,||jieqgtonpnxgvx.com^
 DOMAIN,||jpmnuqjsvxaeu.online^
+DOMAIN,||jyfokynyguhama.com^
 DOMAIN,||k1eei389elkn5vjhm8ln.rest^
 DOMAIN,||lej511y713prbj.rest^
+DOMAIN,||lorrygirted.com^
+DOMAIN,||lqukunpcegkfy.website^
+DOMAIN,||lvsqckalshorv.space^
+DOMAIN,||mfjdkpezhsft.com^
 DOMAIN,||mocoanbohoraperoral.cyou^
 DOMAIN,||mpcmierkjgpis.online^
+DOMAIN,||mrcdoisjdgmjk.site^
+DOMAIN,||nwdknqxufibrh.site^
+DOMAIN,||oarlopdirndls.click^
+DOMAIN,||oblatastabdrawly.cyou^
+DOMAIN,||oilcvdkizprfv.online^
+DOMAIN,||oxglffodehfoh.online^
+DOMAIN,||pedeehopestrops.cyou^
+DOMAIN,||placeantetrousviol.cyou^
+DOMAIN,||puntisthoblike.rest^
+DOMAIN,||qcwimyirmvpj.com^
+DOMAIN,||qpywbpoworamu.site^
 DOMAIN,||riddenepigaea.cyou^
 DOMAIN,||sentrydramm.com^
+DOMAIN,||servedite.cyou^
+DOMAIN,||shirrakiwanis.cfd^
+DOMAIN,||srinsbolqpahk.online^
 DOMAIN,||tagocecmqsjch.site^
+DOMAIN,||tieboydesired.click^
+DOMAIN,||uxtcosmsdhpby.site^
+DOMAIN,||veilavtdutkpn.online^
+DOMAIN,||wamzuzzka.de^
+DOMAIN,||wuvvgqylevsbd.space^
+DOMAIN,||wxadfolpmacya.site^
+DOMAIN,||xjffitcfbxaqg.space^
+DOMAIN,||xsvjtstgjkwui.website^
+DOMAIN,||ycmdbhvwupgkt.space^
+DOMAIN,||ycnr91cg7cottpwqcug.rest^
+DOMAIN,||yqvfvhathvgdb.website^
 DOMAIN,! Anti-drainer eth phishing
 DOMAIN,! $document blocks
 DOMAIN,!! Third-party
@@ -667588,6 +667643,8 @@ DOMAIN,! Source name: EasyPrivacy Admiral tracking servers
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_admiral.txt
 DOMAIN,! easyprivacy_trackingservers_admiral.txt
 DOMAIN,! Admiral
+DOMAIN,||alchemyjewels.com^
+DOMAIN,||bigpawdesigns.com^
 DOMAIN,||cryptcal.com^
 DOMAIN,||dragonlace.net^
 DOMAIN,! Source name: EasyPrivacy international tracking servers
