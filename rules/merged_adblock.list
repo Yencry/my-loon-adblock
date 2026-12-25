@@ -1,7 +1,7 @@
 #!/bin/bash
 # 聚合广告拦截规则 - Loon格式
-# 生成时间: 2026-12-25 13:12:37
-# 总规则数: 967224
+# 生成时间: 2026-12-25 22:33:30
+# 总规则数: 967393
 # 规则来源: 1Hosts (Lite), hBlock, Multi NORMAL, Fanboy-Cookiemonster, EasylistChina, AdGuardSDNSFilter, rejectAd, Advertising_Domain, Advertising
 
 DOMAIN,! Title: 1Hosts (Lite)
@@ -655379,9 +655379,9 @@ DOMAIN,||zzycj.com^
 DOMAIN,||zzyud.com^
 DOMAIN,||zzz-event.com^
 DOMAIN,||zzzclub.org^
-DOMAIN,! Checksum: vu8qKArr7/jeKpcrUkMetg
+DOMAIN,! Checksum: 7tMyNJc/BCP14XjEsKDZpg
 DOMAIN,! Title: Easylist Cookie List
-IP-CIDR6,! Last modified: 2026-12-25 08:35 UTC
+IP-CIDR6,! Last modified: 2026-12-25 22:00 UTC
 DOMAIN,! Expires: 9 days (update frequency)
 DOMAIN,! License: http://creativecommons.org/licenses/by/3.0/
 DOMAIN,! Please report any unblocked content or problems by email or in our forums
@@ -659276,7 +659276,6 @@ DOMAIN,carrerajeans.com##.sessionnotification
 DOMAIN,colormango.com##.setprivacy
 QUANTAMAGAZINE.ORG,simonsfoundation.org
 DOMAIN,player.streamguys.com##.sg-gdpr
-DOMAIN,thisvegangirl.com##.sgcc-main-wrapper
 DOMAIN,chitika.com##.sh-page-notice
 DOMAIN,coderland.com##.shadow-cookiesbanner
 DOMAIN,liveblocks.io##.shadow-marketing-elevation-popover
@@ -659719,6 +659718,8 @@ DOMAIN,!! .popup-cookies
 MEDICALXPRESS.COM,phys.org
 DOMAIN,!! #ccc
 DBF.NL,ku.dk
+DOMAIN,!! .sgcc-main-wrapper
+ADALLIANCE.NL,bleeckerbakery.co.il
 DOMAIN,!! .wt-cli-cookie-bar-container
 CONIAPROFUMI.COM,ganassa.com
 DOMAIN,!! .cookie-disclaimer
@@ -661940,7 +661941,6 @@ DOMAIN,vanderlindentandartsen.nl##.row-md-split
 DOMAIN,meistershof.nl##.rstboxes
 DOMAIN,plenion.be##.s-cookie__modal32
 DOMAIN,iservoetbalvanavond.nl##.sc-hGPBjI
-DOMAIN,adalliance.nl##.sgcc-main-wrapper
 DOMAIN,moderndentalcare.nl##.sh-page-notice
 DOMAIN,claudiakookt.nl##.show.dark
 DOMAIN,studiobybo.com##.site-notification
@@ -662169,11 +662169,13 @@ BIKE.CO.IL,bniyah.co.il###scn-banner-root
 CLIMMA.CO.IL,derech-eretz.co.il
 DOMAIN,sport1.maariv.co.il###sport1-cookie-banner
 DOMAIN,brurya.co.il###tera-cookie-consent
+DOMAIN,tengift.co.il###tgcc
 DAN-MARBLE.CO.IL,israel-extreme.com
 DOMAIN,dan-marble.co.il###tp-cookie-overlay
 DOMAIN,ballon.co.il###twg-cookie-bar
 AGRICA.CO.IL,cts.co.il
 DOMAIN,vidms.co.il###vidms-cookie-notice
+DOMAIN,yigal-allon-centre.org.il###visuali-cc-wrap
 DOMAIN,webify.co.il###wbc-banner
 DOMAIN,cal-online.co.il###wc-using-cookies
 CELLFI.CO.IL,idan2000.co.il
@@ -662183,7 +662185,7 @@ LUBIT.CO.IL,talronbatt.co.il###www-cookies-consent-banner
 DOMAIN,iroads.co.il##.CookiePolicyDisclaimer
 DOMAIN,fattal.co.il##.CookiesApprovalPopup_container__T9DF_
 DOMAIN,amot.co.il##.Cookies__StyledSnackbar-sc-1o4gw82-1
-DOMAIN,intelligence.org.il##.GDPR_popup
+ELICOHEN-MUSEUM.CO.IL,intelligence.org.il##.GDPR_popup
 DOMAIN,lastprice.co.il##.PCConsent
 SHOP.SANO.CO.IL,sportsale-online.com##.accept_cookies_wrapper
 DOMAIN,kupat.co.il##.ama-cookie-banner
@@ -662209,6 +662211,7 @@ DOMAIN,pazgas.co.il##.cookies-popup-overlay
 ACKERSTEIN.CO.IL,adkan.org.il
 BAKERYTLV.CO.IL,landwercafe.co.il##.cookies_modal_container
 DOMAIN,pais.co.il##.cookies_sec
+DOMAIN,gordoniahotels.com##.cookies_wrapper
 DOMAIN,erroca.co.il##.custom-cookie-bar
 BURSTEINSTORE.CO.IL,kitchenware.co.il
 DOMAIN,tel-aviv.gov.il##.customerAgreement
@@ -662246,6 +662249,7 @@ DOMAIN,oomame.co.il##.oomame-privacy
 AVIS.CO.IL,cadillac.co.il
 DOMAIN,lightin.co.il##.pcs-short-strip
 DOMAIN,super-pharm.co.il##.phcBlockCookiesWrap
+DOMAIN,pinkapp.co.il##.pk-consent
 DOMAIN,gomobile.co.il##.popup-contents
 DOMAIN,colmobil.co.il##.popup-privacy
 MEEX.CO.IL,nofey-habashan.co.il##.popup-privacy-policy
@@ -662256,7 +662260,6 @@ ELECTRA-DANKO.CO.IL,electra-elco-cs.co.il
 DOMAIN,ksp.co.il##.rtl-1075xo6
 ARAD-AC.CO.IL,tlvmall.com##.sbb-sticky-bar
 DOMAIN,mazda.co.il##.sc-26e57d0b-0.hsLpSr
-BLEECKERBAKERY.CO.IL,million-kisot.co.il
 DOMAIN,my.mor.org.il##.shadow-consent-banner
 JSPCA.ORG.IL,letlive.org.il##.site-consent-banner
 DOMAIN,l-s.co.il##.sogo-pc-banner
@@ -662264,6 +662267,7 @@ DOMAIN,israelprintcenter.co.il##.sux-cb-backdrop
 DOMAIN,tzilzul.co.il##.tzilzul-cookies
 DOMAIN,htrl.co.il##.w3d-cb-banner
 DOMAIN,mgweb.co.il##.widget_privacy_alert
+DOMAIN,thebursa.co.il##.ws-ckn
 DOMAIN,sancar.co.il##.xtra-cookie
 DOMAIN,zabilo.com##.zbcc
 DOMAIN,lastminute.co.il##app-notifications-container
@@ -664823,10 +664827,10 @@ DOMAIN,@@||rambox.app/wp-content/plugins/complianz-gdpr/$~third-party
 DOMAIN,@@||vesmir.cz/components/eu_cookie/$script
 DOMAIN,@@||vulcangas.com^*/cookie-notice/$script
 @@||WEBTV.STOFA.DK/PUBLIC/JS/COOKIE-BANNER.$SCRIPT,~third-party
-DOMAIN,! Checksum: raHxoTLS8EjsQJ61xnGMLQ
-DOMAIN,! Version: 202612251302
+DOMAIN,! Checksum: WAP6k+COl01AAJlSwGxz+g
+DOMAIN,! Version: 202612252222
 DOMAIN,! Title: EasyList China
-IP-CIDR6,! Last modified: 25 Dec 2026 13:02 UTC
+IP-CIDR6,! Last modified: 25 Dec 2026 22:22 UTC
 DOMAIN,! Expires: 1 days (update frequency)
 DOMAIN,! Homepage: https://github.com/easylist/easylistchina/
 DOMAIN,! EasyList China subscription
@@ -673240,7 +673244,7 @@ DOMAIN,! Title: AdGuard DNS filter
 ! DESCRIPTION: FILTER COMPOSED OF SEVERAL OTHER FILTERS (ADGUARD BASE FILTER,Tracking Protection filter
 DOMAIN,! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 DOMAIN,! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-IP-CIDR6,! Last modified: 2026-12-25T12:12:40.139Z
+IP-CIDR6,! Last modified: 2026-12-25T22:07:27.124Z
 DOMAIN,! Compiled by @adguard/hostlist-compiler v2.1.0
 DOMAIN,! Source name: AdGuard Base filter ad servers
 DOMAIN,! Source: https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt
@@ -673703,6 +673707,19 @@ DOMAIN,||54.222.186.106^
 DOMAIN,! AfreecaTV
 DOMAIN,! Yandex ads in apps
 DOMAIN,!NOTE: Regular rules
+DOMAIN,||cizaa.tech^
+DOMAIN,||companinons.site^
+DOMAIN,||cpmmax.site^
+DOMAIN,||d10sbd116h2zht.cloudfront.net^
+DOMAIN,||deepads.ru^
+DOMAIN,||hely.tech^
+DOMAIN,||miskyc.tech^
+DOMAIN,||okvmm.tech^
+DOMAIN,||stamye.tech
+DOMAIN,||successwe.site^
+DOMAIN,||topnotchs.tech^
+DOMAIN,||trk.appleads.ru^
+DOMAIN,||service-ads-api.tver.jp^
 DOMAIN-SUFFIX,libaishuo.com^
 DOMAIN,||adapi*.boomplaymusic.com^
 DOMAIN,||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^
@@ -673756,6 +673773,7 @@ DOMAIN,||rtbimp-loadbalancer-*.amazonaws.com^
 DOMAIN,!+ PLATFORM(ios)
 DOMAIN,||deloton.com$important
 DOMAIN,||oclasrv.com$important
+DOMAIN,! BIGO Ads
 DOMAIN,!----- For HTTPS websites when HTTPS filtering is disabled ------
 DOMAIN,!----------------------------------------------------------------
 DOMAIN,! Source name: AdGuard Polish filter ad servers
@@ -673796,6 +673814,7 @@ DOMAIN,! Disabled in DNS filter
 DOMAIN,! Blocking piwik analytics subdomain(for DNS filtering)
 DOMAIN,|piwik.
 DOMAIN,! NOTE: Regular rules
+DOMAIN,||m-tag.tver.jp^
 DOMAIN,||vitals-prod-*.run.app^
 DOMAIN,||telemetry.*.oraclecloud.com^
 DOMAIN,||events.*.oci.oraclecloud.com^
@@ -674290,6 +674309,7 @@ DOMAIN,! GoatCounter : goatcounter.com disguised trackers
 DOMAIN,! Company name: GoatCounter
 DOMAIN,! GoDaddy : ads2.bid disguised trackers
 DOMAIN,! Ingenious Technologies : affex.org disguised trackers
+DOMAIN,! disabled due to the very large file size https://adguardteam.github.io/cname-trackers/data/trackers/ingenious-technologies.txt
 DOMAIN,! INFOnline : iocnt.net disguised trackers
 DOMAIN,! Company name: INFOnline
 DOMAIN,! Keyade : k.keyade.com disguised trackers
@@ -674397,67 +674417,203 @@ DOMAIN,! Source name: EasyList ad servers
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist_adservers.txt
 DOMAIN,! Non-flagged (Generic blocks)
 DOMAIN,||1kjw7f3nrq36or3ml5ztihz8l9t86.rest^
+DOMAIN,||4un184l6rnntecy8lenryql84h.rest^
 DOMAIN,||5wvopk2ntxt93xem1nfqtkt.rest^
 DOMAIN,||alluutqafahky.space^
+DOMAIN,||amkqtmjpkhygi.space^
 DOMAIN,||ammofolly.cyou^
+DOMAIN,||asbestcaboblarvae.cfd^
+DOMAIN,||avhnufwzao.in^
+DOMAIN,||ayylqnklsouzt.site^
+DOMAIN,||bbuqyfjpqcukz.site^
+DOMAIN,||belowghrush.rest^
+DOMAIN,||benefitbonier.cfd^
+DOMAIN,||bitumennat.com^
 DOMAIN,||bsnddbvtacupt.website^
+DOMAIN,||bspsqqnnampfr.space^
+DOMAIN,||butylsolach.com^
+DOMAIN,||canapesunfast.com^
+DOMAIN,||canthallupanar.com^
+DOMAIN,||cartiercoheir.com^
+DOMAIN,||cibtrwfdwjvfo.site^
+DOMAIN,||ckdikcjizlcsc.website^
 DOMAIN,||cncfrvamgekxm.space^
 DOMAIN,||colapuchera.com^
 DOMAIN,||cqbkkpnrupdvk.online^
+DOMAIN,||cuvnuxnequtgg.online^
+DOMAIN,||cwgzlwwrbfgvc.website^
+DOMAIN,||cxzpdbgtudtaq.site^
+DOMAIN,||cyclopepengo.cyou^
 DOMAIN,||cydersrengue.com^
 DOMAIN,||daleelerah.info
+DOMAIN,||darzaibcxqglm.space^
+DOMAIN,||demiramahemcowmen.cyou^
+DOMAIN,||doorbarytastow.cyou^
+DOMAIN,||dyhotyivpqthf.space^
+DOMAIN,||e6q4thhu9yyt8bekn3.cfd^
 DOMAIN,||eewoocyglohps.website^
+DOMAIN,||efnlidqjvyrjv.site^
 DOMAIN,||efonhlozhvqht.website^
+DOMAIN,||elusionfliers.cfd^
+DOMAIN,||esphfkhhdbcvm.website^
+DOMAIN,||fjskewyhqxman.site^
+DOMAIN,||fmaozqwrpnzkt.website^
+DOMAIN,||fmekdtygfcmdp.space^
+DOMAIN,||fmqucppsqrzdy.space^
+DOMAIN,||foavyfbidcctu.space^
+DOMAIN,||foembsgkefkrr.website^
 DOMAIN,||fophfcatttuvv.site^
+DOMAIN,||foramsmicron.rest^
+DOMAIN,||fossilsapnea.cfd^
 DOMAIN,||fractusjouncedecyne.cyou^
+DOMAIN,||frqdriyjtmzfv.site^
+DOMAIN,||ftkadaehtkebl.website^
+DOMAIN,||fudbonze.com^
+DOMAIN,||fudzhlfwydcbc.space^
+DOMAIN,||fuffyhewhalldohter.cyou^
+DOMAIN,||furzesanisal.com^
+DOMAIN,||fvywfhjjakgpd.space^
 DOMAIN,||fypwkoozuozwc.website^
+DOMAIN,||geggeetaiping.com^
+DOMAIN,||gelslzpotmida.site^
 DOMAIN,||get-me-wow.
+DOMAIN,||gushettayrona.click^
 DOMAIN,||gwufrnrnioheo.site^
+DOMAIN,||haggeistrapttoro.cyou^
+DOMAIN,||hckeqmxygudcc.website^
+DOMAIN,||hjqdmkvnjxqco.site^
 DOMAIN,||hoilrmnpsnqds.online^
+DOMAIN,||horkeydeepish.click^
+DOMAIN,||hyfscwqtjftrx.site^
+DOMAIN,||iambicenrut.click^
 DOMAIN,||iglprhtqpofzb.website^
 DOMAIN,||ikeybkdnswmrl.space^
+DOMAIN,||ipdfwswjxhqvr.website^
+DOMAIN,||isbaqkybfuzff.space^
 DOMAIN,||jagvbmfhxsioc.space^
+DOMAIN,||jbpedlysrhtmq.online^
+DOMAIN,||jewhxirmzjpug.online^
+DOMAIN,||jizjiracko.de^
+DOMAIN,||jjlhrwblrroyg.website^
 DOMAIN,||juhmvfclzttnd.space^
+DOMAIN,||kaclmkrgfoyfr.site^
+DOMAIN,||kcjwonpdjsixl.website^
+DOMAIN,||kdgqkhfqomhak.online^
+DOMAIN,||kgvvdvmsshnmx.website^
+DOMAIN,||kokvhodstlbdk.website^
 DOMAIN,||krqeabshyxnbp.space^
 DOMAIN,||landmengingers.cfd^
 DOMAIN,||larksnonairzachun.cfd^
+DOMAIN,||ldfcdqjpotwlt.site^
+DOMAIN,||lewpzyehfblrg.site^
+DOMAIN,||lfyftgkaljftg.online^
+DOMAIN,||lhnckqpwxmycv.space^
+DOMAIN,||liastiresswa.cfd^
+DOMAIN,||loppersmarli.cfd^
 DOMAIN,||lqqmyyszrvvsz.space^
+DOMAIN,||lqxyabmxemiew.space^
+DOMAIN,||lunulehorstes.rest^
+DOMAIN,||maltedcrotonssooreyn.cyou^
+DOMAIN,||mandatenlodge.cfd^
+DOMAIN,||marlyburette.cfd^
+DOMAIN,||mautcytons.cfd^
+DOMAIN,||mendtwa.com^
 DOMAIN,||mervhkjgcjuiw.site^
+DOMAIN,||mhdedwuoizacg.space^
+DOMAIN,||mismeetpernine.cfd^
 DOMAIN,||mkegrnpeaaldz.space^
+DOMAIN,||mqopjpieylrxl.online^
+DOMAIN,||msjumnyjcuwwh.online^
+DOMAIN,||muzhikswhoop.rest^
 DOMAIN,||mxhmutemeuuxt.online^
 DOMAIN,||ngiiunyvbeedi.website^
+DOMAIN,||nnblgilknrkjh.website^
+DOMAIN,||nophmhqowvyyf.online^
+DOMAIN,||notschewsjigs.cyou^
+DOMAIN,||o2l2jiiez8qkpxt954ebt9j2f.cfd^
+DOMAIN,||obekyipolomfr.site^
+DOMAIN,||odoikfysgcdql.space^
+DOMAIN,||oemawhjbxxsku.online^
 DOMAIN,||ofgjqsbqpgdpn.online^
 DOMAIN,||ojxhwdsgyudlg.site^
+DOMAIN,||olnnwsojloddq.online^
 DOMAIN,||otalkkcdelhxi.website^
+DOMAIN,||outselljustina.com^
+DOMAIN,||owxaffdfiob.in^
+DOMAIN,||p876i7gijbjy628g8bxkrm7hiz8.cfd^
+DOMAIN,||paqvwkvexmqyv.site^
 DOMAIN,||pdumoontrmwtd.space^
 DOMAIN,||pigdomlaulauantar.cyou^
 DOMAIN,||ploczvfjxuaxf.space^
+DOMAIN,||plrrztnyxaiam.site^
 DOMAIN,||prebidpici.com^
+DOMAIN,||pushrodrunways.cyou^
+DOMAIN,||pvdchrclpdxhd.online^
+DOMAIN,||pvdsnjynikbno.website^
 DOMAIN,||pvybnyzijakfa.site^
+DOMAIN,||qgutdmnicjgrf.space^
+DOMAIN,||qlcwxuzqwfglwz9yql1g.rest^
+DOMAIN,||qlindbpmdbhkk.website^
 DOMAIN,||qziwudvxehuaw.space^
+DOMAIN,||redefygees.com^
+DOMAIN,||rhstzrjzvgals.space^
 DOMAIN,||ronyonswastabl.rest^
+DOMAIN,||rszahdvzcsexl.site^
+DOMAIN,||rvxnwfzwyibhk.website^
+DOMAIN,||rxvlamguhhffm.site^
+DOMAIN,||rxzscxxovngpu.website^
 DOMAIN,||rzmqlkokibgcp.space^
 DOMAIN,||saftlyshah.rest^
+DOMAIN,||satingpottery.cyou^
 DOMAIN,||sawbucksnyes.com^
+DOMAIN,||sclatstoreyspurry.cfd^
 DOMAIN,||scouterdaw.com^
+DOMAIN,||scrivantath.com^
 DOMAIN,||sherbetpeptids.click^
 DOMAIN,||sinescaffoy.com^
 DOMAIN,||stervemiconia.com^
+DOMAIN,||subwaysbatties.click^
 DOMAIN,||tfssyounzscaa.site^
 DOMAIN,||tilestalayot.com^
+DOMAIN,||tknc6hfwkuyv1mx1c3oupm.rest^
+DOMAIN,||tlaihaaylyerw.site^
+DOMAIN,||tubulenairobihima.cfd^
 DOMAIN,||twesirrukxa.de^
+DOMAIN,||tyjgfrththptw.online^
 DOMAIN,||ufocxrumkfgxy.website^
+DOMAIN,||ukawtjijpldyt.site^
+DOMAIN,||ukrnkadtkauzl.website^
+DOMAIN,||unakitecachrys.click^
+DOMAIN,||unfairrennet.rest^
+DOMAIN,||unroutlegging.click^
 DOMAIN,||unzenlutose.cyou^
 DOMAIN,||uogfbhwssmwwd.space^
+DOMAIN,||usablelispund.cyou^
+DOMAIN,||vezptkibozmkn.space^
+DOMAIN,||vfdwkyhfuqnqn.space^
 DOMAIN,||vj1qxuz49opx2k1ytxineu97w.rest^
 DOMAIN,||vkqlxflkbldew.online^
+DOMAIN,||wehpgmkensrmw.online^
 DOMAIN,||windsorcacajao.rest^
+DOMAIN,||wjroxbtlikubl.site^
+DOMAIN,||wkusiexfhytzz.site^
+DOMAIN,||wolnocrqaxgtf.website^
+DOMAIN,||womerahhackbut.rest^
 DOMAIN,||wringerstrepspinks.cfd^
 DOMAIN,||wrybillacca.com^
+DOMAIN,||wtuarrlwe.de^
 DOMAIN,||wuzzergola.cyou^
+DOMAIN,||xbalamxxugrxh.site^
+DOMAIN,||xgnsuvcmahykr.space^
 DOMAIN,||xhuhfqj3eh3xozg21brv.cfd^
 DOMAIN,||xjqsuxluespkm.website^
+DOMAIN,||xmccrelarzjhm.site^
+DOMAIN,||xncqqwzejdyiy.site^
+DOMAIN,||xx3buh4ynyotu8kk3kb396bgb97lbhzb627e.cfd^
+DOMAIN,||yacalsarkine.cfd^
+DOMAIN,||ynzyiiglyaqrs.online^
 DOMAIN,||yodledwusopper.cyou^
+DOMAIN,||yrteddziinerc.online^
 DOMAIN,||zhbhxxlqjowla.website^
 DOMAIN,! Anti-drainer eth phishing
 DOMAIN,! $document blocks
@@ -674466,8 +674622,14 @@ DOMAIN,||fidia-ads.com^
 DOMAIN,! Chinese google (https://github.com/easylist/easylist/issues/15643)
 DOMAIN,! PopCash CNAME adservers: dont report duplicates
 DOMAIN,! ad-shield https://github.com/uBlockOrigin/uAssets/issues/26681
+DOMAIN,||adorablewillow.pro^
+DOMAIN,||brightanimal.me^
 DOMAIN,||excellentalto.com^
+DOMAIN,||funnyfern.com^
 DOMAIN,||greatcello.com^
+DOMAIN,||steadyavenue.me^
+DOMAIN,||sunnycherry.com^
+DOMAIN,||whalebrook.me^
 DOMAIN,! ad-shield https://github.com/List-KR/List-KR/pull/892
 DOMAIN,! Samsung/LG/Philips smart-TV ad domains
 DOMAIN,! IP addresses
@@ -674482,6 +674644,8 @@ DOMAIN,! Source name: EasyList adult ad servers third-party
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easylist_adult/adult_thirdparty.txt
 DOMAIN,! Source name: EasyList adult block
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/refs/heads/master/easylist_adult/adult_specific_block.txt
+DOMAIN,||gif.7mmtv.sx^
+DOMAIN,||gif.7tv066.com^
 DOMAIN,! Source name: EasyList China ad servers
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
 DOMAIN,||1024wanzhai.
@@ -674501,9 +674665,13 @@ DOMAIN,! Source name: EasyPrivacy Admiral tracking servers
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_admiral.txt
 DOMAIN,! easyprivacy_trackingservers_admiral.txt
 DOMAIN,! Admiral
+DOMAIN,||goldrevue.com^
+DOMAIN,||heateon.com^
+DOMAIN,||hostwaves.com^
 DOMAIN,||privyrecords.com^
 DOMAIN,||redefinethe.net^
 DOMAIN,||screenandhire.com^
+DOMAIN,||walkingsmiles.com^
 DOMAIN,! Source name: EasyPrivacy international tracking servers
 DOMAIN,! Source: https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_trackingservers_international.txt
 DOMAIN,! German
@@ -674562,6 +674730,7 @@ DOMAIN,||collector-*.luigisbox.com^
 DOMAIN,||events-proxy.mintlify.com
 DOMAIN,||log-*.previewnetworks.com^
 DOMAIN,||mcdp-*.outbrain.com^
+DOMAIN,||photos.pixlee.co^
 DOMAIN,||tracker.twenga.
 DOMAIN,! https://d3ward.github.io/toolz/adblock.html
 DOMAIN,! https://coveryourtracks.eff.org/ Cover your tracks test
